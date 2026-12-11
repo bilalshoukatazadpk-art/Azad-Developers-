@@ -554,7 +554,7 @@ function pump(){
   while(active<MAX&&queue.length){
     (function(job){
       active++;
-      fetch("assets/b64/"+job.key+".b64").then(function(r){
+      fetch("assets/b64/"+job.key+".b64"+((/^page-\d+\.webp$/.test(job.key)||job.key==="azad-developer-company-profile.pdf")?"?v=4":"")).then(function(r){
         if(!r.ok)throw new Error("asset "+job.key+" "+r.status);
         return r.text();
       }).then(function(t){
