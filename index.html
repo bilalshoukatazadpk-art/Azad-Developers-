@@ -1,0 +1,1890 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Azad Developer, Lahore — architectural design, structural design, construction supervision, construction and turnkey solutions for DHA, Bahria Town and LDA-approved plots. Book a meeting or consultation.">
+<meta name="theme-color" content="#3c4f30">
+<meta property="og:title" content="Azad Developer — Design · Build · Deliver">
+<meta property="og:description" content="Architectural design, structural engineering, construction supervision, construction and turnkey delivery — one studio, one standard.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233c4f30'/%3E%3Cpath d='M16 52 V32 C16 21 22.5 13.5 32 10 C41.5 13.5 48 21 48 32 V52' fill='none' stroke='%23cdb07c' stroke-width='2.6'/%3E%3Cpath d='M23 47 L32 26 L41 47' fill='none' stroke='%23f4efe4' stroke-width='3.4'/%3E%3Cpath d='M26.5 39.5 H37.5' stroke='%23cdb07c' stroke-width='2.8'/%3E%3Cpath d='M13 52 H51' stroke='%23f4efe4' stroke-width='2.8'/%3E%3C/svg%3E">
+<title>Azad Developer Lahore — Architecture, Structure, Construction, Turnkey</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Source+Sans+3:wght@400;600;700&family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{
+  --cream:#f8f3e7; --cream2:#f0e7d4; --paper:#fdfaf2;
+  --ink:#2a2f26; --olive:#3c4f30; --olive2:#4d653c;
+  --gold:#a98548; --gold2:#d8bc85; --mut:#666a5e; --line:rgba(42,47,38,.16);
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3","Segoe UI",system-ui,sans-serif;
+  --label:"Archivo","Source Sans 3",system-ui,sans-serif;
+  --num:"IBM Plex Mono","SFMono-Regular",Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+html,body{overflow-x:clip}
+body{font-family:var(--sans);font-size:17px;background:var(--cream);color:var(--ink);line-height:1.55;overflow-x:clip;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;min-height:44px}
+.eyebrow{font-family:var(--label);font-size:.68rem;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--gold)}
+.eyebrow.light{color:var(--gold2)}
+h1,h2{font-family:var(--serif);font-weight:600;line-height:1.04;letter-spacing:0}
+.script{font-family:var(--serif);font-style:italic;font-weight:600;letter-spacing:0}
+.wrap{max-width:1280px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+section{position:relative}
+
+/* ---------- NAV ---------- */
+nav{text-shadow:0 1px 14px rgba(24,34,18,.5);position:fixed;inset:0 0 auto 0;width:100%;max-width:100vw;z-index:60;display:flex;align-items:center;justify-content:space-between;
+  gap:20px;padding:18px clamp(20px,4vw,52px);color:#fff;transition:background .4s,color .4s,padding .4s,box-shadow .4s}
+nav.solid{text-shadow:none;background:rgba(248,243,231,.94);backdrop-filter:blur(14px);color:var(--ink);padding-top:12px;padding-bottom:12px;box-shadow:0 1px 0 var(--line)}
+.logo{display:flex;align-items:center;gap:13px;min-height:44px;flex:none}
+.logo-mark{width:43px;height:43px;flex:none}
+.wordmark{display:flex;flex-direction:column;line-height:1}
+.wm-name{font-family:var(--serif);font-size:1.52rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
+.wm-sub{font-size:.55rem;font-family:var(--label);font-weight:800;letter-spacing:.5em;text-transform:uppercase;color:var(--gold2);margin-top:4px}
+nav.solid .wm-sub{color:var(--gold)}
+::selection{background:var(--gold);color:#fff}
+.navlinks{display:flex;gap:34px;font-family:var(--label);font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.navlinks a{padding:12px 2px;opacity:.92}
+.navlinks a:hover{opacity:1;color:var(--gold2)}
+nav.solid .navlinks a:hover{color:var(--gold)}
+.cta{display:inline-flex;font-family:var(--label);align-items:center;gap:10px;background:#fff;color:var(--ink);border:1px solid #fff;
+  padding:12px 24px;border-radius:999px;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;transition:.3s;min-height:44px}
+.cta:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.cta.dark{background:var(--olive);border-color:var(--olive);color:#fff}
+.cta.dark:hover{background:var(--gold);border-color:var(--gold)}
+.cta.ghost{background:transparent;color:#fff}
+.cta.ghost:hover{background:#fff;color:var(--ink)}
+nav.solid .cta{background:var(--olive);border-color:var(--olive);color:#fff}
+.burger{display:none;background:transparent;border:0;color:inherit;width:44px;height:44px;font-size:1.3rem}
+.mobilemenu{display:none;position:fixed;inset:64px 16px auto 16px;z-index:59;background:var(--paper);border-radius:18px;
+  padding:14px;box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.mobilemenu.open{display:block}
+.mobilemenu a{display:block;padding:14px 16px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:.82rem;border-radius:10px}
+.mobilemenu a:hover{background:var(--cream2)}
+
+
+/* ---------- SCROLL FILM (3D house -> blueprint -> rebuild) ---------- */
+.film{height:720vh;background:#46573a}
+.film-sticky{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;color:#fff;
+  background:linear-gradient(180deg,var(--sky1,#6b7d52),var(--sky2,#3c4c2e) 62%,#2f3d26)}
+.film-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.film-sticky.no-webgl .film-fallback{opacity:.92}
+.film-sticky.webgl-on .film-fallback{opacity:0}
+#filmCanvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+#filmCanvas:active{cursor:grabbing}
+.film-shade{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,rgba(24,34,18,.6),rgba(24,34,18,.22) 48%,transparent 70%),
+             linear-gradient(0deg,rgba(24,34,18,.6),transparent 46%),
+             linear-gradient(180deg,rgba(24,34,18,.42),transparent 24%)}
+.film-copy{position:absolute;z-index:4;left:clamp(20px,5vw,64px);bottom:clamp(84px,12vh,124px);
+  max-width:min(580px,calc(100vw - 110px));pointer-events:none}
+.film-copy .swap{transition:opacity .45s ease,transform .45s ease}
+.film-copy.fading .swap{opacity:0;transform:translateY(16px)}
+.film-copy h1{font-size:clamp(2.7rem,6.6vw,5.5rem);margin:12px 0 14px;text-shadow:0 3px 34px rgba(24,34,18,.55)}
+.film-copy h1 .script{font-size:1.13em;color:#f0d49c}
+.film-copy .eyebrow.light,.film-tag{color:#f0d49c;text-shadow:0 2px 16px rgba(24,34,18,.65)}
+.film-copy p.lede{max-width:470px;font-size:clamp(.96rem,1.4vw,1.08rem);color:rgba(255,255,255,.94);text-shadow:0 2px 16px rgba(24,34,18,.5)}
+.film-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;pointer-events:auto}
+.film-tag{position:absolute;z-index:4;top:92px;left:clamp(20px,5vw,64px);pointer-events:none;text-shadow:0 2px 14px rgba(24,34,18,.55)}
+.film-hint{position:absolute;z-index:4;top:96px;right:clamp(20px,4vw,52px);text-align:right;pointer-events:none;
+  font-size:.62rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.92);line-height:2;text-shadow:0 2px 14px rgba(24,34,18,.6)}
+.film-hint b{color:#f0d49c}
+.film-rail{position:absolute;z-index:5;right:clamp(14px,3vw,40px);top:50%;transform:translateY(-50%);
+  display:flex;flex-direction:column;gap:6px}
+.film-rail button{display:flex;font-family:var(--label);align-items:center;gap:10px;flex-direction:row-reverse;background:none;border:0;
+  color:rgba(255,255,255,.72);font-size:.6rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;
+  padding:7px 2px;min-height:36px}
+.film-rail button i{width:9px;height:9px;border-radius:50%;border:1.5px solid rgba(255,255,255,.7);flex:none;transition:.35s}
+.film-rail button span{opacity:0;transform:translateX(6px);transition:.35s;white-space:nowrap;
+  text-shadow:0 2px 12px rgba(0,0,0,.6)}
+.film-rail button:hover span,.film-rail button.on span{opacity:1;transform:none}
+.film-rail button.on{color:#fff}
+.film-rail button.on i{background:var(--gold2);border-color:var(--gold2);transform:scale(1.45);
+  box-shadow:0 0 0 6px rgba(205,176,124,.22)}
+.film-ui{position:absolute;z-index:5;left:clamp(20px,5vw,64px);right:clamp(20px,5vw,64px);bottom:30px;
+  display:flex;align-items:center;gap:20px;pointer-events:none}
+.film-count{font-family:var(--num);font-size:1.35rem;white-space:nowrap}
+.film-count small{color:var(--gold2)}
+.film-bar{flex:1;height:2px;background:rgba(255,255,255,.24);border-radius:2px;overflow:hidden}
+.film-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.film-pct{font-family:var(--num);font-size:.78rem;font-weight:800;letter-spacing:.22em;color:var(--gold2);min-width:44px;text-align:right}
+.film-cue{font-size:.62rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.85);
+  display:flex;align-items:center;gap:12px;white-space:nowrap}
+.film-cue i{display:block;width:1px;height:34px;background:linear-gradient(var(--gold2),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(.3);transform-origin:top}60%{transform:scaleY(1)}100%{transform:scaleY(.3);transform-origin:top;opacity:.4}}
+.film-chip{position:absolute;font-family:var(--label);z-index:3;pointer-events:none;opacity:0;transform:translateY(10px);
+  transition:opacity .6s ease,transform .6s ease;
+  font-size:.62rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:#f2ecdd;
+  background:rgba(44,58,36,.55);border:1px solid rgba(205,176,124,.55);backdrop-filter:blur(8px);
+  padding:9px 15px;border-radius:999px;white-space:nowrap}
+.film-chip b{color:var(--gold2)}
+.film-sticky[data-phase="0"] .chip-plan{opacity:1;transform:none}
+.film-sticky[data-phase="2"] .chip-struct{opacity:1;transform:none}
+.film-sticky[data-phase="5"] .chip-done{opacity:1;transform:none}
+.chip-a{right:16%;top:24%}.chip-b{right:9%;top:58%}.chip-c{left:44%;top:18%}
+.film-stats{position:absolute;z-index:4;right:clamp(64px,7vw,110px);bottom:96px;display:flex;gap:34px;
+  pointer-events:none;transition:opacity .5s}
+.film-sticky:not([data-phase="5"]) .film-stats{opacity:0}
+.film-stats div b{font-family:var(--num);font-size:1.8rem;font-weight:500;display:block;line-height:1}
+.film-stats div span{font-size:.6rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2)}
+@media(max-width:920px){
+  .film{height:640vh}
+  .film-copy{max-width:calc(100vw - 64px);bottom:104px}
+  .film-copy h1{font-size:clamp(2.25rem,10.5vw,3.1rem)}
+  .film-copy p.lede{font-size:.94rem}
+  .film-btns{margin-top:18px}
+  .film-tag{top:80px;font-size:.56rem;letter-spacing:.24em;max-width:78vw;line-height:1.9}
+  .film-hint{display:none}
+  .film-stats{display:none}
+  .film-rail{right:8px}
+  .film-rail button span{display:none}
+  .film-cue{display:none}
+  .chip-a{right:6%;top:14%;font-size:.56rem;padding:8px 12px}.chip-b{display:none}.chip-c{left:auto;right:16%;top:33%}
+  .film-ui{left:16px;right:16px;bottom:24px;gap:12px}
+}
+
+/* ---------- BRAND STRIP / MARQUEE ---------- */
+.brandstrip{background:var(--olive);color:#ece3d2;overflow:hidden;padding:20px 0;
+  border-top:1px solid rgba(205,176,124,.45);border-bottom:1px solid rgba(205,176,124,.45)}
+.marquee{display:flex;width:max-content;animation:marquee 30s linear infinite}
+.marquee:hover{animation-play-state:paused}
+.mq-group{display:flex;align-items:center;flex:none}
+.mq-group span{font-family:var(--serif);font-size:1.35rem;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;white-space:nowrap;padding:0 26px}
+.mq-group span.script{text-transform:none;letter-spacing:.02em;font-size:1.25rem;color:var(--gold2)}
+.mq-group i{color:var(--gold);font-style:normal;font-size:.8rem}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.hero-mark{position:absolute;right:0;top:9%;width:min(38vw,480px);height:auto;opacity:.13;
+  color:#fff;z-index:1;pointer-events:none}
+
+/* ---------- THE MARK (brand) ---------- */
+.brand{background:radial-gradient(110% 130% at 85% 0%,#4d653c,var(--olive) 52%,#2c3d24);
+  color:#f2ecdd;padding:clamp(80px,11vw,130px) 0;overflow:hidden}
+.brand-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.brand-card{border:1px solid rgba(205,176,124,.5);border-radius:26px;padding:clamp(36px,5vw,56px) 30px;
+  text-align:center;background:rgba(244,239,228,.04);position:relative}
+.brand-card::before{content:"";position:absolute;inset:10px;border:1px solid rgba(205,176,124,.25);
+  border-radius:19px;pointer-events:none}
+.brand-card .big-mark{width:min(210px,52vw);height:auto;margin:0 auto;color:#f4efe4}
+.brand-card .wm-name{font-size:2rem;color:#fff;display:block;margin-top:22px}
+.brand-card .wm-sub{font-size:.62rem}
+.brand-card .tag{font-family:var(--serif);font-style:italic;font-size:1.45rem;letter-spacing:.02em;color:var(--gold2);margin-top:16px;line-height:1.1}
+.brand h2{font-size:clamp(2.6rem,5.6vw,4.6rem);margin:16px 0 16px;color:#fff}
+.brand h2 .script{color:var(--gold2);font-size:1.12em}
+.brand .lede{color:rgba(242,236,221,.82);max-width:520px}
+.mark-rows{margin-top:36px;border-top:1px solid rgba(205,176,124,.35)}
+.mark-row{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:17px 2px;
+  border-bottom:1px solid rgba(205,176,124,.35);align-items:baseline}
+.mark-row b{font-family:var(--serif);font-size:1.4rem;font-weight:600;color:var(--gold2)}
+.mark-row span{color:rgba(242,236,221,.85);font-size:.95rem}
+.brand-values{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.brand-values div{border:1px solid rgba(205,176,124,.55);border-radius:999px;padding:11px 22px;
+  font-size:.72rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:#f2ecdd}
+.brand-values div em{color:var(--gold2);font-style:normal}
+
+/* ---------- SERVICES ---------- */
+.services{background:var(--cream);padding:clamp(64px,9vw,110px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:52px}
+.sec-head h2{font-size:clamp(2.6rem,6vw,4.8rem);margin-top:16px}
+.sec-head h2 .script{color:var(--gold);font-size:1.12em}
+.sec-head p{max-width:400px;color:var(--mut)}
+.svc-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:start}
+.svc-list{border-top:1px solid var(--line)}
+.svc-row{width:100%;display:flex;align-items:baseline;gap:20px;text-align:left;background:none;border:0;
+  border-bottom:1px solid var(--line);padding:24px 6px;color:var(--ink);transition:.3s}
+.svc-row .no{font-family:var(--num);font-size:.8rem;font-weight:800;letter-spacing:.2em;color:var(--gold)}
+.svc-row .name{font-family:var(--serif);font-size:clamp(1.7rem,3.2vw,2.5rem);font-weight:500;line-height:1.05;flex:1}
+.svc-row .arr{font-size:1.2rem;color:var(--gold);opacity:0;transform:translateX(-8px);transition:.3s}
+.svc-row:hover .name,.svc-row.active .name{color:var(--olive2)}
+.svc-row.active .arr{opacity:1;transform:none}
+.svc-row.active{background:linear-gradient(90deg,rgba(176,141,79,.1),transparent)}
+.svc-panel{position:sticky;top:96px;background:var(--olive);color:#f2ecdd;border-radius:22px;overflow:hidden}
+.svc-panel .ph{height:250px;overflow:hidden}
+.svc-panel .ph img{width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+.svc-panel .pb{padding:30px 32px 34px}
+.svc-panel h3{font-family:var(--serif);font-size:2rem;font-weight:500;margin-bottom:10px}
+.svc-panel p{color:rgba(242,236,221,.82);font-size:.96rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{font-size:.7rem;font-family:var(--label);font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  border:1px solid rgba(205,176,124,.55);color:var(--gold2);padding:8px 13px;border-radius:999px}
+.svc-panel .cta{margin-top:26px}
+.deliverables{margin-top:64px;background:var(--paper);border:1px solid var(--line);border-radius:22px;
+  padding:clamp(26px,4vw,44px);display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.deliverables h3{font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:500;line-height:1.05;margin:12px 0}
+.deliverables h3 .script{color:var(--gold)}
+.deliverables p{color:var(--mut);max-width:460px}
+.deliv-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.deliv-list div{border-top:2px solid var(--gold);padding-top:12px}
+.deliv-list b{font-family:var(--serif);font-size:1.35rem;font-weight:600;display:block}
+.deliv-list span{font-size:.86rem;color:var(--mut)}
+
+/* ---------- BEFORE / AFTER ---------- */
+.ba{background:#333a2e;color:#fff;padding:clamp(64px,9vw,110px) 0}
+.ba h2{font-size:clamp(2.6rem,6vw,4.8rem);margin:16px 0 14px}
+.ba h2 .script{color:var(--gold2);font-size:1.12em}
+.ba .lede{color:rgba(255,255,255,.75);max-width:520px;margin-bottom:44px}
+.ba-frame{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:16/8.2;min-height:340px;
+  touch-action:none;cursor:ew-resize;user-select:none;background:#222}
+.ba-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba-after{clip-path:inset(0 0 0 var(--split,50%))}
+.ba-handle{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;background:#fff;transform:translateX(-1px);z-index:3;
+  box-shadow:0 0 24px rgba(0,0,0,.5)}
+.ba-handle b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;
+  background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;font-size:1rem;letter-spacing:2px}
+.ba-label{position:absolute;font-family:var(--label);top:20px;z-index:2;font-size:.66rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;
+  background:rgba(10,13,10,.55);backdrop-filter:blur(8px);padding:9px 15px;border-radius:999px}
+.ba-label.l{left:20px}.ba-label.r{right:20px}
+.ba-range{width:100%;margin-top:18px;accent-color:var(--gold);height:36px}
+
+/* ---------- EXTERIOR STUDIO ---------- */
+.studio{min-height:100svh;color:#fff;display:flex;align-items:center;overflow:hidden;background:var(--olive)}
+.studio .bg{position:absolute;inset:0;overflow:hidden}
+.studio .bg img{width:100%;height:100%;object-fit:cover;transition:filter .8s ease}
+.studio .tint{position:absolute;inset:0;mix-blend-mode:multiply;opacity:0;transition:opacity .8s,background .8s;pointer-events:none}
+.studio .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,34,18,.24),transparent 55%)}
+.studio-panel{position:relative;z-index:2;margin:110px clamp(20px,5vw,64px);min-width:0;max-width:min(470px,calc(100vw - 40px));
+  background:rgba(52,68,42,.8);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.16);
+  border-radius:24px;padding:clamp(28px,4vw,46px)}
+.studio-panel h2{font-size:clamp(2.6rem,5.4vw,4.2rem);margin:14px 0 12px}
+.studio-panel h2 .script{color:var(--gold2);font-size:1.12em}
+.studio-panel p{color:rgba(255,255,255,.82);font-size:.96rem}
+.finish-list{margin-top:26px;display:grid;gap:8px}
+.finish{width:100%;display:flex;align-items:center;gap:14px;text-align:left;background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.14);color:#fff;border-radius:14px;padding:12px 16px;transition:.3s}
+.finish:hover{background:rgba(255,255,255,.13)}
+.finish.on{border-color:var(--gold2);background:rgba(176,141,79,.22)}
+.finish .sw{width:30px;height:30px;border-radius:50%;flex:none;border:2px solid rgba(255,255,255,.6)}
+.finish b{font-family:var(--serif);font-size:1.25rem;font-weight:600;flex:1;min-width:0}
+.finish small{color:rgba(255,255,255,.65);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+.finish-note{margin-top:18px;font-size:.88rem;color:var(--gold2);min-height:1.4em}
+
+/* ---------- INSIDE ---------- */
+.inside{min-height:100svh;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:var(--ink)}
+.inside .bg{position:absolute;inset:0;overflow:hidden}
+.inside .bg img{width:100%;height:100%;object-fit:cover}
+.inside .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,34,18,.26),transparent 40%,transparent 52%,rgba(24,34,18,.62))}
+.inside-inner{position:relative;z-index:2;padding:120px clamp(20px,5vw,64px) 0;max-width:1280px;margin:0 auto;width:100%}
+.inside h2{font-size:clamp(2.8rem,7vw,5.8rem);margin:16px 0 14px;max-width:820px;text-shadow:0 4px 34px rgba(0,0,0,.4)}
+.inside h2 .script{font-size:1.12em}
+.inside p{max-width:500px;color:rgba(255,255,255,.9)}
+.spec-strip{position:relative;z-index:2;max-width:1280px;margin:52px auto 0;width:100%;
+  padding:26px clamp(20px,5vw,64px) 36px;display:flex;gap:clamp(26px,5vw,70px);flex-wrap:wrap;
+  border-top:1px solid rgba(255,255,255,.28)}
+.spec-strip div b{font-family:var(--num);font-size:2.1rem;font-weight:500;display:block;line-height:1}
+.spec-strip div span{font-size:.64rem;font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2)}
+
+/* ---------- ESTIMATE ---------- */
+.estimate{background:var(--cream);padding:clamp(64px,9vw,110px) 0}
+.est-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,90px);align-items:start}
+.estimate h2{font-size:clamp(2.8rem,6vw,5rem);margin:16px 0 16px}
+.estimate h2 .script{color:var(--gold);font-size:1.12em}
+.estimate .lede{color:var(--mut);max-width:440px;margin-bottom:40px}
+.field-label{font-size:.68rem;font-family:var(--label);font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);
+  display:flex;justify-content:space-between;align-items:baseline;margin:34px 0 14px}
+.field-label output{font-family:var(--num);font-size:1.7rem;letter-spacing:0;text-transform:none;color:var(--ink);font-weight:600}
+input[type=range]{width:100%;accent-color:var(--olive2);height:36px;cursor:pointer}
+.range-ends{display:flex;justify-content:space-between;font-size:.74rem;color:var(--mut);font-weight:700}
+.pills{display:flex;gap:10px;flex-wrap:wrap}
+.pill{background:transparent;border:1px solid var(--line);border-radius:999px;padding:12px 22px;
+  font-size:.82rem;font-weight:800;letter-spacing:.06em;color:var(--ink);transition:.25s}
+.pill:hover{border-color:var(--gold)}
+.pill.on{background:var(--olive);border-color:var(--olive);color:#fff}
+.est-out{background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:clamp(28px,4vw,44px);
+  position:sticky;top:96px;box-shadow:0 30px 60px rgba(38,51,31,.1)}
+.est-out .lab{font-size:.66rem;font-family:var(--label);font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.est-total{font-family:var(--num);letter-spacing:-.02em;font-size:clamp(3rem,6vw,4.6rem);font-weight:500;line-height:1.05;margin:8px 0 4px}
+.est-meta{display:flex;gap:36px;margin:20px 0 30px;padding-bottom:26px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.est-meta b{font-family:var(--num);font-size:1.7rem;font-weight:600;display:block;line-height:1.1}
+.est-meta span{font-size:.64rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+.bar-row{display:grid;grid-template-columns:118px 1fr 86px;align-items:center;gap:14px;margin-top:15px;font-size:.84rem}
+.bar-row .bn{font-weight:700}
+.bar-track{height:9px;background:var(--cream2);border-radius:99px;overflow:hidden}
+.bar-track i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:99px;transition:width .6s ease}
+.bar-row .bv{font-family:var(--num);text-align:right;color:var(--mut);font-weight:700;font-variant-numeric:tabular-nums}
+.est-note{margin-top:26px;font-size:.82rem;color:var(--mut)}
+.est-out .cta{margin-top:22px;width:100%;justify-content:center}
+
+/* ---------- CLOSING / PROPOSAL ---------- */
+.closing{color:#fff;overflow:hidden;background:var(--olive)}
+.closing .bg{position:absolute;inset:0;overflow:hidden}
+.closing .bg img{width:100%;height:100%;object-fit:cover}
+.closing .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,34,18,.4),rgba(24,34,18,.58))}
+.closing-inner{position:relative;z-index:2;padding:clamp(90px,12vw,150px) clamp(20px,5vw,64px);
+  max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(36px,6vw,90px);align-items:center}
+.closing h2{font-size:clamp(3rem,7vw,6rem);margin:16px 0 18px}
+.closing h2 .script{font-size:1.12em}
+.closing .lede{color:rgba(255,255,255,.88);max-width:470px}
+.closing-points{margin-top:34px;display:grid;gap:14px}
+.closing-points div{display:flex;gap:14px;align-items:baseline}
+.closing-points b{color:var(--gold2);font-family:var(--num);font-size:1.2rem}
+.closing-points span{color:rgba(255,255,255,.88);font-size:.95rem}
+.form-card{background:rgba(250,247,239,.97);color:var(--ink);border-radius:24px;padding:clamp(26px,3.6vw,40px);
+  box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.form-mark{width:48px;height:48px;color:var(--olive);margin-bottom:14px}
+.form-card h3{font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1.05}
+.form-card>p{color:var(--mut);font-size:.92rem;margin:8px 0 22px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-grid .full{grid-column:1/-1}
+label.fl{display:block;font-size:.66rem;font-family:var(--label);font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-bottom:7px}
+.form-card input,.form-card select,.form-card textarea{width:100%;border:1px solid var(--line);background:#fff;
+  border-radius:12px;padding:13px 15px;font-family:inherit;font-size:.96rem;color:var(--ink);min-height:48px}
+.form-card textarea{min-height:96px;resize:vertical}
+.form-card input:focus,.form-card select:focus,.form-card textarea:focus{outline:2px solid var(--gold);border-color:transparent}
+.form-card .submit{width:100%;justify-content:center;margin-top:18px}
+.form-success{display:none;text-align:center;padding:26px 6px}
+.form-success.show{display:block}
+.form-success .tick{width:66px;height:66px;border-radius:50%;background:var(--olive);color:#fff;margin:0 auto 18px;
+  display:flex;align-items:center;justify-content:center;font-size:1.7rem}
+.form-success h4{font-family:var(--serif);font-size:1.9rem;font-weight:600;margin-bottom:8px}
+.form-success p{color:var(--mut);font-size:.94rem;max-width:380px;margin:0 auto 22px}
+
+/* ---------- FOOTER ---------- */
+footer{background:#2e352a;color:#e9e2d0;padding:64px 0 40px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap}
+.foot .logo{color:#fff}
+.foot nav2{display:block}
+.foot-links{display:flex;gap:44px;flex-wrap:wrap}
+.foot-links div b{display:block;font-size:.64rem;font-family:var(--label);letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);margin-bottom:14px}
+.foot-links a{display:block;padding:7px 0;color:rgba(233,226,208,.82);font-size:.92rem;min-height:36px}
+.foot-links a:hover{color:#fff}
+.foot-giant{font-family:var(--serif);font-weight:700;text-transform:uppercase;text-align:center;
+  font-size:clamp(1.9rem,7.1vw,6.4rem);line-height:1.08;letter-spacing:.04em;white-space:nowrap;width:100%;
+  color:rgba(205,176,124,.14);-webkit-text-stroke:1.5px rgba(216,188,133,.72);margin:64px 0 10px;overflow:hidden}
+.watermark-line{font-family:var(--serif);font-weight:700;text-transform:uppercase;text-align:center;
+  font-size:clamp(1.9rem,7.1vw,6.4rem);line-height:1.08;letter-spacing:.04em;white-space:nowrap;width:100%;
+  color:transparent;-webkit-text-stroke:1.5px rgba(169,133,72,.4);overflow:hidden;pointer-events:none;user-select:none}
+.foot-tag{text-align:center;font-family:var(--serif);font-style:italic;font-size:1.35rem;letter-spacing:.02em;color:var(--gold2);margin-bottom:8px}
+.foot-base{margin-top:48px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.8rem;color:rgba(233,226,208,.6)}
+
+
+/* ---------- CTA ROWS / FLOATING CTA ---------- */
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.cta-row.center{justify-content:center}
+.float-cta{position:fixed;font-family:var(--label);right:18px;z-index:58;display:inline-flex;align-items:center;gap:9px;
+  background:var(--gold);color:#fff;border:1px solid var(--gold2);border-radius:999px;
+  padding:14px 24px;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;
+  box-shadow:0 18px 40px rgba(44,58,36,.34);transition:opacity .4s,transform .4s;
+  bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.float-cta:hover{background:var(--olive);border-color:var(--olive)}
+.float-cta.hide{display:none}
+@media(max-width:640px){.float-cta{right:12px;padding:12px 18px;font-size:.7rem}}
+
+/* ---------- PROJECTS SHOWCASE ---------- */
+.projects{background:var(--cream2);padding:clamp(70px,10vw,120px) 0}
+.proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.proj{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.proj .ph{aspect-ratio:4/3;overflow:hidden}
+.proj .ph img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.proj:hover .ph img{transform:scale(1.06)}
+.proj .pb{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+.proj .area{font-size:.64rem;font-family:var(--label);font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--gold)}
+.proj h3{font-family:var(--serif);font-size:1.85rem;font-weight:600;line-height:1.08;margin:10px 0 8px}
+.proj p{color:var(--mut);font-size:.93rem;flex:1}
+.proj .specs{display:flex;gap:18px;flex-wrap:wrap;margin:18px 0;padding-top:16px;border-top:1px solid var(--line)}
+.proj .specs div b{font-family:var(--num);font-size:1.25rem;font-weight:600;display:block;line-height:1.1}
+.proj .specs div span{font-size:.58rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
+.proj .cta{align-self:flex-start}
+
+/* ---------- CLIENTS ---------- */
+.clients{background:var(--olive);color:#f2ecdd;padding:clamp(70px,10vw,115px) 0;overflow:hidden}
+.clients h2{font-size:clamp(2.6rem,6vw,4.8rem);margin:16px 0 14px;color:#fff}
+.clients h2 .script{color:var(--gold2);font-size:1.12em}
+.clients .lede{color:rgba(242,236,221,.82);max-width:560px}
+.client-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:46px}
+.client{border:1px solid rgba(205,176,124,.4);border-radius:16px;padding:26px 20px;text-align:center;
+  background:rgba(244,239,228,.04);transition:.3s}
+.client:hover{background:rgba(176,141,79,.18);border-color:var(--gold2)}
+.client b{font-family:var(--serif);font-size:1.45rem;font-weight:600;display:block;line-height:1.15;color:#fff}
+.client span{font-size:.6rem;font-family:var(--label);font-weight:800;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2);display:block;margin-top:8px}
+.stats-band{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:52px;padding-top:42px;
+  border-top:1px solid rgba(205,176,124,.35)}
+.stats-band div b{font-family:var(--num);font-size:clamp(2.2rem,4.6vw,3.4rem);font-weight:500;display:block;line-height:1;color:#fff}
+.stats-band div span{font-size:.64rem;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--gold2);display:block;margin-top:9px}
+
+/* ---------- REVIEWS ---------- */
+.reviews{background:var(--cream);padding:clamp(70px,10vw,120px) 0}
+.rev-summary{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.rev-summary .score{font-family:var(--num);font-size:3.4rem;font-weight:600;line-height:1}
+.stars{color:var(--gold);letter-spacing:3px;font-size:1.05rem}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px 28px;display:flex;flex-direction:column}
+.rev .q{font-family:var(--serif);font-size:1.32rem;font-weight:500;line-height:1.35;flex:1;margin:14px 0 22px}
+.rev .who{display:flex;align-items:center;gap:14px;padding-top:18px;border-top:1px solid var(--line)}
+.rev .ava{width:48px;height:48px;border-radius:50%;flex:none;background:var(--olive);color:var(--gold2);
+  display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.2rem;font-weight:600}
+.rev .who b{display:block;line-height:1.25}
+.rev .who span{font-size:.78rem;color:var(--mut)}
+@media(max-width:920px){
+  .proj-grid,.rev-grid{grid-template-columns:minmax(0,1fr)}
+  .client-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats-band{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+
+/* ---------- COMPANY PROFILE / FLIPBOOK / WHATSAPP ---------- */
+.profile{background:var(--cream2);padding:clamp(70px,10vw,120px) 0;overflow:hidden}
+.profile-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(36px,6vw,84px);align-items:center}
+.profile-cover{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:3/4.1;max-width:440px;width:100%;
+  margin:0 auto;box-shadow:34px 40px 70px rgba(38,51,31,.32);border:1px solid rgba(169,133,72,.5);background:var(--olive)}
+.profile-cover img{width:100%;height:100%;object-fit:cover}
+.profile-cover .pc-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,34,18,.34),transparent 38%,transparent 58%,rgba(24,34,18,.78))}
+.profile-cover .pc-top{position:absolute;top:26px;left:0;right:0;text-align:center;color:#fff}
+.profile-cover .pc-top .wm-name{font-size:1.7rem;display:block}
+.profile-cover .pc-top .wm-sub{color:var(--gold2)}
+.profile-cover .pc-mark{width:64px;height:64px;margin:0 auto 12px;color:#fff}
+.profile-cover .pc-bottom{position:absolute;left:0;right:0;bottom:30px;text-align:center;color:#fff;padding:0 26px}
+.profile-cover .pc-bottom b{font-family:var(--serif);font-size:1.9rem;font-weight:600;display:block;line-height:1.12}
+.profile-cover .pc-bottom span{font-family:var(--label);font-size:.64rem;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold2);display:block;margin-top:10px}
+.profile h2{font-size:clamp(2.6rem,5.6vw,4.6rem);margin:16px 0 16px}
+.profile h2 .script{color:var(--gold)}
+.profile .lede{color:var(--mut);max-width:540px}
+.profile-points{margin:30px 0 6px;border-top:1px solid var(--line)}
+.profile-points div{display:flex;gap:16px;align-items:baseline;padding:15px 2px;border-bottom:1px solid var(--line)}
+.profile-points b{font-family:var(--num);color:var(--gold);font-size:.95rem;flex:none}
+.profile-points span{color:var(--ink);font-size:.97rem}
+.profile-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.cta.wa{background:#1faa55;border-color:#1faa55;color:#fff}
+.cta.wa:hover{background:#178a44;border-color:#178a44}
+.cta.wa svg,.wa-float svg{width:19px;height:19px;flex:none}
+.profile-note{margin-top:18px;font-size:.86rem;color:var(--mut)}
+.profile .watermark-line{margin-top:clamp(48px,7vw,84px)}
+.wa-float{position:fixed;left:18px;z-index:58;display:inline-flex;align-items:center;gap:10px;
+  background:#1faa55;color:#fff;border:1px solid #178a44;border-radius:999px;padding:14px 22px;
+  font-family:var(--label);font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  box-shadow:0 18px 40px rgba(23,90,48,.38);transition:background .3s,transform .3s;
+  bottom:calc(88px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.wa-float:hover{background:#178a44}
+.wa-float.hide{display:none}
+@media(max-width:640px){.wa-float{left:12px;padding:13px 16px;font-size:.68rem}.wa-float span{display:none}.wa-float svg{width:22px;height:22px}}
+.flipbook{position:fixed;inset:0;height:100vh;height:100dvh;z-index:90;background:#182013;display:none;flex-direction:column;color:#f2ecdd}
+.flipbook.open{display:flex}
+.fb-bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px clamp(14px,3vw,34px);
+  border-bottom:1px solid rgba(205,176,124,.35)}
+.fb-bar .fb-title{font-family:var(--serif);font-size:1.25rem;font-weight:600;margin-right:auto}
+.fb-bar .fb-title small{display:block;font-family:var(--label);font-size:.6rem;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold2)}
+.fb-btn{display:inline-flex;align-items:center;gap:8px;background:transparent;color:#f2ecdd;
+  border:1px solid rgba(205,176,124,.6);border-radius:999px;padding:10px 18px;min-height:44px;
+  font-family:var(--label);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.fb-btn:hover{background:var(--gold);color:#fff}
+.fb-stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;gap:10px;padding:18px clamp(8px,2vw,28px);min-height:0;perspective:1800px}
+.fb-pages{position:relative;display:flex;gap:6px;align-items:stretch;justify-content:center;max-height:100%;transform-origin:center}
+.fb-pages::before{content:"Loading profile\2026";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--label);font-size:.68rem;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold2)}
+.fb-pages img{position:relative;z-index:1;background:#f2ecdd;border-radius:4px;box-shadow:0 30px 70px rgba(0,0,0,.55);max-height:calc(100vh - 196px);max-height:calc(100dvh - 196px);width:auto;max-width:100%;min-width:0;opacity:1;transition:opacity .3s ease}
+.fb-pages img.err{opacity:1;color:#182013;font-size:.9rem;padding:28px 22px;max-width:min(420px,88vw);text-align:center}
+.fb-pages img.ready{opacity:1}
+.fb-progress{height:3px;background:rgba(205,176,124,.22);flex:none}
+.fb-progress i{display:block;height:100%;width:5%;background:var(--gold2);transition:width .35s ease}
+.cta.ghost{background:transparent;border-color:var(--olive);color:var(--olive)}
+.cta.ghost:hover{background:var(--olive);color:#fff}
+button.profile-cover{cursor:pointer;padding:0;font:inherit;text-align:inherit;display:block;touch-action:manipulation;-webkit-tap-highlight-color:rgba(216,188,133,.35)}
+.profile-cover>*{pointer-events:none}
+#openFlipbook{touch-action:manipulation;-webkit-tap-highlight-color:rgba(216,188,133,.35)}
+.profile-cover .pc-open{display:inline-block;margin-top:16px;background:rgba(24,34,18,.72);color:#f2ecdd;border:1px solid rgba(216,188,133,.75);border-radius:999px;padding:9px 18px;font-family:var(--label);font-size:.66rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.fb-pages.turn-next{animation:fbNext .45s ease}
+.fb-pages.turn-prev{animation:fbPrev .45s ease}
+@keyframes fbNext{0%{transform:rotateY(0)}45%{transform:rotateY(-16deg) scale(.985);opacity:.55}100%{transform:rotateY(0)}}
+@keyframes fbPrev{0%{transform:rotateY(0)}45%{transform:rotateY(16deg) scale(.985);opacity:.55}100%{transform:rotateY(0)}}
+.fb-nav{flex:none;width:52px;height:52px;border-radius:50%;border:1px solid rgba(205,176,124,.6);
+  background:rgba(244,239,228,.06);color:#f2ecdd;font-size:1.3rem;display:flex;align-items:center;justify-content:center}
+.fb-nav:hover{background:var(--gold);color:#fff}
+.fb-nav:disabled{opacity:.3;pointer-events:none}
+.fb-foot{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;
+  padding:12px 16px calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  font-family:var(--num);font-size:.85rem;color:var(--gold2)}
+.fb-foot .fb-hint{font-family:var(--label);font-size:.62rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:rgba(242,236,221,.65)}
+@media(max-width:920px){.profile-grid{grid-template-columns:minmax(0,1fr)}.profile-cover{max-width:360px}}
+@media(max-width:640px){.fb-bar{gap:8px;padding:10px 12px}.fb-bar .fb-title{font-size:1.02rem;width:100%}.fb-btn{padding:8px 13px;font-size:.62rem;min-height:40px}.fb-stage{padding:10px 6px}.fb-pages{width:100%}.fb-pages img{max-height:calc(100vh - 232px);max-height:calc(100dvh - 232px);max-width:calc(100vw - 12px)}.fb-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;background:rgba(24,32,19,.62);backdrop-filter:blur(4px)}#fbPrev{left:8px}#fbNext{right:8px}.fb-foot{gap:10px;padding-top:8px}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:920px){
+  nav{padding-left:16px;padding-right:12px;gap:8px}
+  .logo{gap:9px;min-width:0}
+  .logo-mark{width:34px;height:34px}
+  .wm-name{font-size:1.12rem;letter-spacing:.16em}
+  .wm-sub{font-size:.46rem;letter-spacing:.34em}
+  .brand-grid{grid-template-columns:minmax(0,1fr)}
+  .mark-row{grid-template-columns:1fr;gap:4px}
+  .hero-mark{width:52vw;right:0;top:6%}
+  .mq-group span{font-size:1.1rem;padding:0 18px}
+  .navlinks{display:none}.burger{display:block;flex:none}
+  nav .cta{display:none}
+  .svc-grid,.est-grid,.closing-inner,.deliverables{grid-template-columns:minmax(0,1fr)}
+  .svc-grid>*,.est-grid>*,.closing-inner>*,.deliverables>*{min-width:0}
+  .studio-panel{margin-left:16px;margin-right:16px;max-width:calc(100vw - 32px)}
+  .finish small{display:none}
+  .ba-frame{max-width:100%}
+  .svc-panel,.est-out{position:static}
+  .ba-frame{aspect-ratio:4/3.4}
+  .form-grid{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:96px 1fr 76px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important}
+  html{scroll-behavior:auto}.rv{opacity:1;transform:none}
+}
+</style>
+<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
+<script>
+/* Binary assets (images, company-profile PDF, Three.js, flipbook pages) ship
+   as base64 TEXT files under assets/b64/ so the whole site can be pushed to
+   GitHub and deployed on Vercel as plain text. At runtime each file is
+   fetched once, decoded to a Blob, and handed out as a Blob URL. */
+(function(){
+"use strict";
+var MIME={webp:"image/webp",jpg:"image/jpeg",jpeg:"image/jpeg",png:"image/png",pdf:"application/pdf",js:"text/javascript"};
+var cache={},urls={},queue=[],active=0,MAX=6;
+function mimeFor(key){var ext=key.split(".").pop().toLowerCase();return MIME[ext]||"application/octet-stream"}
+function decode(text,mime){
+  var bin=atob(text.replace(/\s+/g,"")),len=bin.length,bytes=new Uint8Array(len);
+  for(var i=0;i<len;i++)bytes[i]=bin.charCodeAt(i);
+  return URL.createObjectURL(new Blob([bytes],{type:mime}));
+}
+function pump(){
+  while(active<MAX&&queue.length){
+    (function(job){
+      active++;
+      fetch("assets/b64/"+job.key+".b64").then(function(r){
+        if(!r.ok)throw new Error("asset "+job.key+" "+r.status);
+        return r.text();
+      }).then(function(t){
+        var u=decode(t,mimeFor(job.key));urls[job.key]=u;job.resolve(u);
+      }).catch(function(e){delete cache[job.key];job.reject(e)})
+      .then(function(){active--;pump()});
+    })(queue.shift());
+  }
+}
+function load(key){
+  if(cache[key])return cache[key];
+  cache[key]=new Promise(function(resolve,reject){queue.push({key:key,resolve:resolve,reject:reject})});
+  pump();return cache[key];
+}
+function url(key){return urls[key]||""}
+window.AzadAssets={load:load,url:url};
+/* Preload everything at boot, most visible first: hero + main imagery,
+   Three.js for the film, all 20 flipbook pages (so opening the profile is
+   instant), then the company-profile PDF for Download / Open. */
+var pageKeys=[];for(var n=1;n<=20;n++)pageKeys.push("page-"+(n<10?"0":"")+n+".webp");
+["hero.jpg","dha-villa.webp","three.min.js","land.webp","bahria-street.webp",
+ "lahore-interior.webp","site-supervision.webp","frame.webp"]
+ .concat(pageKeys).concat(["azad-developer-company-profile.pdf"])
+ .forEach(function(k){load(k).catch(function(){})});
+function apply(){
+  Array.prototype.forEach.call(document.querySelectorAll("img[data-asset]"),function(img){
+    load(img.getAttribute("data-asset")).then(function(u){img.src=u}).catch(function(){});
+  });
+  Array.prototype.forEach.call(document.querySelectorAll("a[data-pdf]"),function(a){
+    load("azad-developer-company-profile.pdf").then(function(u){a.href=u}).catch(function(){});
+  });
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",apply);else apply();
+/* A PDF link tapped before its Blob URL is ready still downloads / opens. */
+document.addEventListener("click",function(e){
+  var a=e.target&&e.target.closest?e.target.closest("a[data-pdf]"):null;
+  if(!a)return;
+  var u=url("azad-developer-company-profile.pdf");
+  if(u){if(a.getAttribute("href")!==u)a.href=u;return}
+  e.preventDefault();
+  load("azad-developer-company-profile.pdf").then(function(u2){
+    a.href=u2;
+    var t=document.createElement("a");t.href=u2;
+    if(a.hasAttribute("download"))t.download=a.getAttribute("download");
+    if(a.target)t.target=a.target;
+    if(a.rel)t.rel=a.rel;
+    document.body.appendChild(t);t.click();t.remove();
+  }).catch(function(){});
+});
+})();
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="ad-mark" viewBox="0 0 64 64">
+      <path d="M13 55 V31 C13 19 20.5 10.5 32 6 C43.5 10.5 51 19 51 31 V55" fill="none" stroke="#cdb07c" stroke-width="2.2"/>
+      <path d="M18.5 55 V32 C18.5 22.5 24 16 32 12.5 C40 16 45.5 22.5 45.5 32 V55" fill="none" stroke="currentColor" stroke-width="1.3" opacity=".5"/>
+      <path d="M22 52 L32 25 L42 52" fill="none" stroke="currentColor" stroke-width="3.2"/>
+      <path d="M25.8 41 H38.2" stroke="#cdb07c" stroke-width="2.6"/>
+      <path d="M32 17.5 L35.2 21.5 L32 25.5 L28.8 21.5 Z" fill="#cdb07c"/>
+      <path d="M10 55 H54" stroke="currentColor" stroke-width="2.6"/>
+      <path d="M19 60 H45" stroke="#cdb07c" stroke-width="1.6"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav id="nav">
+  <a class="logo" href="#top" aria-label="Azad Developer — home">
+    <svg class="logo-mark" aria-hidden="true"><use href="#ad-mark"/></svg>
+    <span class="wordmark"><span class="wm-name">Azad</span><span class="wm-sub">Developer</span></span>
+  </a>
+  <div class="navlinks">
+    <a href="#services">Services</a>
+    <a href="#top">The Build</a>
+    <a href="#projects">Projects</a>
+    <a href="#clients">Clients</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#estimate">Estimate</a>
+    <a href="#profile">Company Profile</a>
+  </div>
+  <a class="cta" href="#start">Book a Meeting</a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+</nav>
+<div class="mobilemenu" id="mobileMenu">
+  <a href="#services">Services</a><a href="#top">The Build</a><a href="#projects">Projects</a>
+  <a href="#clients">Clients</a><a href="#reviews">Reviews</a><a href="#estimate">Estimate</a>
+  <a href="#profile">Company Profile</a><a href="#start">Book a Meeting</a><a href="#start">Book a Consultation</a>
+  <a href="https://wa.me/923194972752?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20discuss%20my%20project%20with%20Azad%20Developer." target="_blank" rel="noopener">Chat on WhatsApp</a>
+</div>
+
+<!-- SCROLL FILM: blueprint (first frame) -> build -> finished 3D home; reverse on scroll up -->
+<section class="film" id="top" aria-label="Azad Developer — scroll down to watch the 2D blueprint build into the finished 3D home, scroll up to return to the drawing">
+  <div class="film-sticky" id="filmSticky" data-phase="0">
+    <img class="film-fallback" data-asset="hero.jpg" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="Aerial view of a modern residence with pool and landscaped grounds at dusk">
+    <canvas id="filmCanvas" aria-hidden="true"></canvas>
+    <div class="film-shade"></div>
+
+    <p class="eyebrow light film-tag">Azad Developer · Lahore — The Scroll Build</p>
+    <p class="film-hint"><b>Scroll down</b> to build<br><b>Scroll up</b> to the blueprint<br><b>Drag</b> to orbit</p>
+
+    <span class="film-chip chip-plan chip-a">2D Plan · <b>4,200 sq ft</b></span>
+    <span class="film-chip chip-plan chip-b">Architectural + Structural maps</span>
+    <span class="film-chip chip-struct chip-a">RCC Frame · <b>Columns &amp; beams</b></span>
+    <span class="film-chip chip-struct chip-c">Supervised pours</span>
+    <span class="film-chip chip-done chip-a">Turnkey · <b>Keys in hand</b></span>
+
+    <div class="film-copy" id="filmCopy">
+      <div class="swap">
+        <p class="eyebrow light" id="filmKicker">Stage 01 — The Blueprint · 2D Map</p>
+        <h1 id="filmTitle">Every home starts as <span class="script">a line.</span></h1>
+        <p class="lede" id="filmText">This is the 2D blueprint — dimensioned, resolved, ready for DHA, Bahria Town or LDA approval. Scroll down and watch it build into the finished 3D home. Scroll back up and it returns to the drawing.</p>
+      </div>
+      <div class="film-btns" id="filmBtns">
+        <a class="cta" href="#start">Book a Consultation →</a>
+        <a class="cta ghost" href="#start">Book a Meeting</a>
+      </div>
+    </div>
+
+    <div class="film-stats" aria-hidden="true">
+      <div><b>5</b><span>Disciplines, one team</span></div>
+      <div><b>2D + 3D</b><span>Maps &amp; elevations</span></div>
+      <div><b>Turnkey</b><span>Design to keys</span></div>
+    </div>
+
+    <div class="film-rail" id="filmRail" aria-label="Jump to a stage"></div>
+
+    <div class="film-ui">
+      <div class="film-count"><span id="filmNow">01</span> <small>/ 06</small></div>
+      <div class="film-bar"><i id="filmBar"></i></div>
+      <div class="film-pct" id="filmPct">0%</div>
+      <div class="film-cue" id="filmCue">Scroll to build<i></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND STRIP -->
+<div class="brandstrip" aria-hidden="true">
+  <div class="marquee">
+    <div class="mq-group"><span>Azad Developer</span><i>◆</i><span class="script">design · build · deliver</span><i>◆</i><span>Architecture</span><i>◆</i><span>Structural Design</span><i>◆</i><span>Construction Supervision</span><i>◆</i><span>Construction</span><i>◆</i><span>Turnkey Solutions</span><i>◆</i><span>Lahore</span><i>◆</i></div>
+    <div class="mq-group"><span>Azad Developer</span><i>◆</i><span class="script">design · build · deliver</span><i>◆</i><span>Architecture</span><i>◆</i><span>Structural Design</span><i>◆</i><span>Construction Supervision</span><i>◆</i><span>Construction</span><i>◆</i><span>Turnkey Solutions</span><i>◆</i><span>Lahore</span><i>◆</i></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">What we do</p>
+        <h2>Five disciplines.<br>One <span class="script">accountable</span> team.</h2>
+      </div>
+      <p>Most projects in Lahore fail in the gaps between designer, engineer and builder. We close those gaps — the same studio that draws your DHA, Bahria Town or LDA-approved home engineers it, supervises it and hands you the keys.</p>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc-list" role="tablist" aria-label="Services">
+        <button class="svc-row active" data-svc="0" role="tab" aria-selected="true"><span class="no">01</span><span class="name">Architectural Design</span><span class="arr">→</span></button>
+        <button class="svc-row" data-svc="1" role="tab" aria-selected="false"><span class="no">02</span><span class="name">Structural Design</span><span class="arr">→</span></button>
+        <button class="svc-row" data-svc="2" role="tab" aria-selected="false"><span class="no">03</span><span class="name">Construction Supervision</span><span class="arr">→</span></button>
+        <button class="svc-row" data-svc="3" role="tab" aria-selected="false"><span class="no">04</span><span class="name">Construction</span><span class="arr">→</span></button>
+        <button class="svc-row" data-svc="4" role="tab" aria-selected="false"><span class="no">05</span><span class="name">Turnkey Solutions</span><span class="arr">→</span></button>
+      </div>
+
+      <aside class="svc-panel">
+        <div class="ph"><img loading="lazy" decoding="async" id="svcImg" data-asset="dha-villa.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="Modern stone and timber residence in DHA Lahore at dusk"></div>
+        <div class="pb">
+          <h3 id="svcTitle">Architectural Design</h3>
+          <p id="svcText">Homes drawn for their exact piece of ground — light, wind, privacy and view studied before a single wall is placed. You approve the house in 3D before it exists in concrete.</p>
+          <div class="chips" id="svcChips"></div>
+          <a class="cta" href="#start">Book a Consultation →</a>
+        </div>
+      </aside>
+    </div>
+
+    <div class="deliverables rv">
+      <div>
+        <p class="eyebrow">Drawings you receive</p>
+        <h3>Every line, <span class="script">accounted for.</span></h3>
+        <p>A complete, buildable drawing set — not a sketch and a promise. Each sheet is coordinated across architecture and structure and prepared for DHA, Bahria Town and LDA approval, so what is drawn is exactly what gets built.</p>
+        <div class="cta-row"><a class="cta dark" href="#start">Book a Meeting →</a><a class="cta dark" href="#estimate">Estimate my build</a></div>
+      </div>
+      <div class="deliv-list">
+        <div><b>Architectural maps</b><span>Floor plans, sections, roof and site layouts</span></div>
+        <div><b>Structural maps</b><span>Foundation, column, beam and slab drawings</span></div>
+        <div><b>2D plans</b><span>Dimensioned layouts for approval &amp; execution</span></div>
+        <div><b>3D elevations</b><span>Photoreal fronts and views before you build</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THE MARK -->
+<section class="brand" id="brand">
+  <div class="wrap brand-grid">
+    <div class="brand-card rv">
+      <svg class="big-mark" role="img" aria-label="Azad Developer logo — an arch framing an A roofline with a gold keystone"><use href="#ad-mark"/></svg>
+      <span class="wm-name">Azad</span>
+      <span class="wm-sub">Developer</span>
+      <p class="tag">from the first line to the last light switch</p>
+    </div>
+    <div class="rv">
+      <p class="eyebrow light">The Azad mark</p>
+      <h2>An arch. A roofline.<br><span class="script">A standard.</span></h2>
+      <p class="lede">Our mark is drawn the way our homes are built — every line carrying meaning, nothing decoration for its own sake.</p>
+      <div class="mark-rows">
+        <div class="mark-row"><b>The Arch</b><span>The doorway of the home you will walk through — and the elevation we design first, in 3D, before a single wall rises.</span></div>
+        <div class="mark-row"><b>The A</b><span>Azad, drawn as a roofline: two pillars meeting at one accountable point, the way design, structure and construction meet in one studio.</span></div>
+        <div class="mark-row"><b>The Keystone</b><span>The gold diamond at the crown — the one stone that locks an arch together, and the standard every drawing and pour is held to.</span></div>
+        <div class="mark-row"><b>The Foundation</b><span>The line everything stands on. Structural maps, supervised pours, honest materials — the part nobody sees, done properly.</span></div>
+      </div>
+      <div class="brand-values">
+        <div>One <em>team</em></div><div>One <em>standard</em></div><div>One <em>contract</em></div><div>Based in <em>Lahore</em></div>
+      </div>
+      <div class="cta-row"><a class="cta" href="#start">Book a Meeting →</a><a class="cta ghost" href="#projects">See our projects</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEFORE / AFTER -->
+<section class="ba" id="beforeafter">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow light">Before · After</p>
+      <h2>Same ground.<br>Same <span class="script">ambition.</span></h2>
+      <p class="lede">Drag the handle. On the left, a quiet Lahore plot. On the right, what one accountable team turns it into — designed, engineered, supervised and finished, from DHA to Bahria Town.</p>
+    </div>
+    <div class="ba-frame rv" id="baFrame" style="--split:50%">
+      <img loading="lazy" decoding="async" data-asset="land.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="Before — empty green plot with mature trees">
+      <img loading="lazy" decoding="async" class="ba-after" data-asset="dha-villa.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="After — finished modern stone and timber residence in DHA Lahore at dusk">
+      <span class="ba-label l">Before</span><span class="ba-label r">After</span>
+      <div class="ba-handle"><b>‹ ›</b></div>
+    </div>
+    <input class="ba-range" id="baRange" type="range" min="4" max="96" value="50" aria-label="Before and after comparison slider">
+    <div class="cta-row"><a class="cta" href="#start">Book a Consultation →</a><a class="cta ghost" href="#start">Book a Meeting</a></div>
+  </div>
+</section>
+
+<!-- EXTERIOR STUDIO -->
+<section class="studio" id="studio">
+  <div class="bg"><img loading="lazy" decoding="async" id="studioImg" data-asset="dha-villa.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="DHA Lahore residence exterior shown in the selected finish"></div>
+  <div class="tint" id="studioTint"></div>
+  <div class="shade"></div>
+  <div class="studio-panel">
+    <p class="eyebrow light">Exterior Studio</p>
+    <h2>Try it on<br>before we<br><span class="script">build it.</span></h2>
+    <p>Five signature finishes, previewed live on the elevation. The final palette is locked into your 3D elevation set before construction begins.</p>
+    <div class="finish-list" id="finishList"></div>
+    <p class="finish-note" id="finishNote"></p>
+    <div class="cta-row"><a class="cta" href="#start">Book a Consultation →</a></div>
+  </div>
+</section>
+
+<!-- INSIDE -->
+<section class="inside" id="inside">
+  <div class="bg"><img loading="lazy" decoding="async" data-asset="lahore-interior.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="Double-height living room in a Lahore home with arched windows, marble floor and brass accents"></div>
+  <div class="shade"></div>
+  <div class="inside-inner rv">
+    <p class="eyebrow light">Inside</p>
+    <h2>The view was<br>the <span class="script">whole point.</span></h2>
+    <p>Structure and scenery planned together — arched glass for Lahore light, marble and walnut underfoot, interiors delivered finished, not left as a shell.</p>
+    <div class="cta-row"><a class="cta" href="#start">Book a Meeting →</a><a class="cta ghost" href="#reviews">Hear it from clients</a></div>
+  </div>
+  <div class="spec-strip">
+    <div><b>24 ft</b><span>Ceiling height</span></div>
+    <div><b>White oak</b><span>Timber &amp; floors</span></div>
+    <div><b>Lahore light</b><span>Orientation</span></div>
+    <div><b>Turnkey</b><span>Finished interiors</span></div>
+  </div>
+</section>
+
+<!-- PROJECTS SHOWCASE -->
+<section class="projects" id="projects">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Selected work · Lahore</p>
+        <h2>Built across<br><span class="script">Lahore.</span></h2>
+      </div>
+      <p>From DHA phases to Bahria Town boulevards and LDA-approved neighbourhoods — one studio carrying design, structure, supervision and construction under a single contract.</p>
+    </div>
+    <div class="proj-grid">
+      <article class="proj rv">
+        <div class="ph"><img loading="lazy" decoding="async" data-asset="dha-villa.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="Modern stone and timber villa in DHA Lahore at dusk, glowing glass and landscaped lawn"></div>
+        <div class="pb">
+          <p class="area">DHA Lahore · Turnkey Residence</p>
+          <h3>The Jacaranda House</h3>
+          <p>A two-storey stone-and-timber home drawn for evening light — double-height glass, screened balconies and a boundary garden that stays private from the street.</p>
+          <div class="specs"><div><b>1 Kanal</b><span>Plot</span></div><div><b>6,800</b><span>Sq ft covered</span></div><div><b>16 mo</b><span>To keys</span></div></div>
+          <a class="cta dark" href="#start">Book a Consultation →</a>
+        </div>
+      </article>
+      <article class="proj rv">
+        <div class="ph"><img loading="lazy" decoding="async" data-asset="bahria-street.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="Row of elegant arched villas along a palm-lined boulevard in Bahria Town Lahore"></div>
+        <div class="pb">
+          <p class="area">Bahria Town Lahore · Villa Row</p>
+          <h3>Boulevard Villas</h3>
+          <p>Arched elevations and shaded courtyards along a palm boulevard — a family of homes designed together, engineered together and handed over street by street.</p>
+          <div class="specs"><div><b>10 Marla</b><span>Each plot</span></div><div><b>12</b><span>Homes</span></div><div><b>Turnkey</b><span>Delivery</span></div></div>
+          <a class="cta dark" href="#start">Book a Consultation →</a>
+        </div>
+      </article>
+      <article class="proj rv">
+        <div class="ph"><img loading="lazy" decoding="async" data-asset="site-supervision.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="Engineers in helmets reviewing blueprints beside a rising concrete frame in Lahore at sunset"></div>
+        <div class="pb">
+          <p class="area">LDA Lahore · Supervision &amp; Structure</p>
+          <h3>Frame-First Builds</h3>
+          <p>Grey structure done properly: engineered columns and beams, supervised pours, verified quantities — the part nobody sees, held to the highest standard.</p>
+          <div class="specs"><div><b>RCC</b><span>Structure</span></div><div><b>Weekly</b><span>Site reports</span></div><div><b>BOQ</b><span>Verified</span></div></div>
+          <a class="cta dark" href="#start">Book a Meeting →</a>
+        </div>
+      </article>
+    </div>
+    <div class="cta-row center rv"><a class="cta dark" href="#start">Book a Meeting — discuss your plot →</a></div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients" id="clients">
+  <div class="wrap">
+    <div class="rv">
+      <p class="eyebrow light">Clients &amp; partners</p>
+      <h2>Trusted on<br>both sides of<br>the <span class="script">drawing.</span></h2>
+      <p class="lede">Homeowners building their first house, overseas Pakistanis building from abroad, and developers who need design, structure and supervision they never have to chase.</p>
+    </div>
+    <div class="client-grid rv">
+      <div class="client"><b>Ravi Estates</b><span>Residential Developer</span></div>
+      <div class="client"><b>Chenab Homes</b><span>Housing Projects</span></div>
+      <div class="client"><b>Indus Living</b><span>Property Group</span></div>
+      <div class="client"><b>Noor Residences</b><span>Apartment Living</span></div>
+      <div class="client"><b>Punjab Properties</b><span>Real Estate Group</span></div>
+      <div class="client"><b>Mughal Courtyard</b><span>Hospitality</span></div>
+      <div class="client"><b>Sahara Developers</b><span>Commercial Builds</span></div>
+      <div class="client"><b>Falcon Housing</b><span>Community Housing</span></div>
+    </div>
+    <div class="stats-band rv">
+      <div><b>120+</b><span>Projects designed</span></div>
+      <div><b>45+</b><span>Homes delivered</span></div>
+      <div><b>98%</b><span>On-time handover</span></div>
+      <div><b>1</b><span>Contract, start to keys</span></div>
+    </div>
+    <div class="cta-row rv"><a class="cta" href="#start">Book a Meeting →</a><a class="cta ghost" href="#start">Book a Consultation</a></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <div>
+        <p class="eyebrow">Client reviews</p>
+        <h2>Lahore builds.<br>Lahore <span class="script">speaks.</span></h2>
+      </div>
+      <div class="rev-summary">
+        <span class="score">4.9</span>
+        <span><span class="stars" aria-label="Rated 4.9 out of 5">★★★★★</span><br>
+        <span style="color:var(--mut);font-size:.9rem">Average client rating<br>across design &amp; turnkey projects</span></span>
+      </div>
+    </div>
+    <div class="rev-grid">
+      <article class="rev rv">
+        <span class="stars">★★★★★</span>
+        <p class="q">&ldquo;We approved our DHA home in 3D before a single brick was laid. What was drawn is exactly what stands today — no surprises, no excuses.&rdquo;</p>
+        <div class="who"><span class="ava">AR</span><span><b>Ahmed Raza</b><span>Turnkey home · DHA Lahore</span></span></div>
+      </article>
+      <article class="rev rv">
+        <span class="stars">★★★★★</span>
+        <p class="q">&ldquo;Building from overseas felt effortless. Weekly site reports, photos of every pour, and a fixed proposal that never quietly grew.&rdquo;</p>
+        <div class="who"><span class="ava">FK</span><span><b>Fatima Khan</b><span>Overseas client · Bahria Town Lahore</span></span></div>
+      </article>
+      <article class="rev rv">
+        <span class="stars">★★★★★</span>
+        <p class="q">&ldquo;Their structural maps and supervision saved us from a contractor&rsquo;s shortcuts. The frame was checked at every stage, in writing.&rdquo;</p>
+        <div class="who"><span class="ava">MS</span><span><b>Muhammad Shahid</b><span>Supervision · LDA Lahore</span></span></div>
+      </article>
+      <article class="rev rv">
+        <span class="stars">★★★★★</span>
+        <p class="q">&ldquo;One team for design, structure and construction meant one phone call for everything. Keys were in our hand two weeks early.&rdquo;</p>
+        <div class="who"><span class="ava">AR</span><span><b>Ayesha Rahman</b><span>Turnkey home · Lahore</span></span></div>
+      </article>
+      <article class="rev rv">
+        <span class="stars">★★★★★</span>
+        <p class="q">&ldquo;As a developer, I need drawings my site can actually build from. Azad&rsquo;s 2D and structural sets are the cleanest we receive.&rdquo;</p>
+        <div class="who"><span class="ava">HT</span><span><b>Hassan Tariq</b><span>Developer partner · Lahore</span></span></div>
+      </article>
+      <article class="rev rv">
+        <span class="stars">★★★★★</span>
+        <p class="q">&ldquo;The elevation they promised in the 3D views is the elevation our street admires every evening. Worth every rupee.&rdquo;</p>
+        <div class="who"><span class="ava">UN</span><span><b>Usman Noor</b><span>Design + build · DHA Lahore</span></span></div>
+      </article>
+    </div>
+    <div class="cta-row center rv"><a class="cta dark" href="#start">Book a Consultation — start your story →</a></div>
+  </div>
+</section>
+
+<!-- ESTIMATE -->
+<section class="estimate" id="estimate">
+  <div class="wrap est-grid">
+    <div class="rv">
+      <p class="eyebrow">Plan your build</p>
+      <h2>What would<br><span class="script">yours</span> take?</h2>
+      <p class="lede">A working Lahore estimate in seconds. Move the covered area, choose a finish tier and your plot type — DHA, Bahria Town or LDA — and the budget responds instantly.</p>
+
+      <div class="field-label"><span>Covered area</span><output id="sqftOut">4,200 sq ft</output></div>
+      <input type="range" id="sqft" min="1000" max="12000" step="100" value="4200" aria-label="Covered area in square feet">
+      <div class="range-ends"><span>1,000</span><span>12,000 sq ft</span></div>
+
+      <div class="field-label"><span>Finish tier</span></div>
+      <div class="pills" id="tierPills">
+        <button class="pill on" data-tier="signature">Signature</button>
+        <button class="pill" data-tier="estate">Estate</button>
+        <button class="pill" data-tier="legacy">Legacy</button>
+      </div>
+
+      <div class="field-label"><span>Plot type</span></div>
+      <div class="pills" id="lotPills">
+        <button class="pill on" data-lot="DHA Lahore">DHA Lahore</button>
+        <button class="pill" data-lot="Bahria Town Lahore">Bahria Town</button>
+        <button class="pill" data-lot="LDA Lahore">LDA / City plot</button>
+      </div>
+    </div>
+
+    <aside class="est-out" aria-live="polite">
+      <p class="lab">Estimated build</p>
+      <div class="est-total" id="estTotal">Rs 4.83 crore</div>
+      <div class="est-meta">
+        <div><b id="estTime">14 months</b><span>Time to keys</span></div>
+        <div><b id="estRate">Rs 11,500</b><span>Per sq ft</span></div>
+      </div>
+      <div id="estBars"></div>
+      <p class="est-note">Indicative Lahore planning estimate covering design, DHA / Bahria Town / LDA approvals, structure and finishes. Your fixed proposal follows a site study and approved drawings — no surprises after that.</p>
+      <a class="cta dark" href="#start">Book a Consultation — get my fixed proposal →</a>
+    </aside>
+  </div>
+</section>
+
+<!-- COMPANY PROFILE: download + flipbook -->
+<section class="profile" id="profile">
+  <div class="wrap">
+    <div class="profile-grid">
+      <button class="profile-cover rv" type="button" id="openFlipbookCover" aria-label="Open the Azad Developer company profile flipbook">
+        <img loading="lazy" decoding="async" data-asset="dha-villa.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt="">
+        <div class="pc-shade"></div>
+        <div class="pc-top">
+          <svg class="pc-mark"><use href="#ad-mark"/></svg>
+          <span class="wm-name">Azad</span><span class="wm-sub">Developer</span>
+        </div>
+        <div class="pc-bottom"><b>Company Profile</b><span>20 Pages · Lahore</span><span class="pc-open">Tap to read →</span></div>
+      </button>
+      <div class="rv">
+        <p class="eyebrow">The company profile</p>
+        <h2>Take Azad Developer<br><span class="script">with you.</span></h2>
+        <p class="lede">Our complete 20-page company profile — services, the blueprint-to-handover journey, DHA, Bahria Town and LDA approvals, finish grades and current Lahore construction rates. Read it here as a flipbook, or download the PDF and share it with your family and partners.</p>
+        <div class="profile-points">
+          <div><b>20</b><span>Pages — design, structure, supervision, construction and turnkey, in full detail</span></div>
+          <div><b>A/B/C</b><span>Finish grades explained, with grey-structure and complete Lahore rates</span></div>
+          <div><b>5–20</b><span>Marla to kanal worked examples, timelines and stage-wise payments</span></div>
+        </div>
+        <div class="profile-btns">
+          <button class="cta dark" type="button" id="openFlipbook">Read the flipbook →</button>
+          <a class="cta dark" href="#" data-pdf download="Azad-Developer-Company-Profile.pdf">Download PDF ↓</a>
+          <a class="cta ghost" href="#" data-pdf target="_blank" rel="noopener">Open PDF ↗</a>
+          <a class="cta wa" href="https://wa.me/923194972752?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20discuss%20my%20project%20with%20Azad%20Developer." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.7 8.23 8.24 0 4.53-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg> Chat on WhatsApp</a>
+        </div>
+        <p class="profile-note">Prefer to talk first? Message the studio on WhatsApp or book a meeting — we reply with a considered next step for your plot.</p>
+      </div>
+    </div>
+    <div class="watermark-line" aria-hidden="true">Azad Developer</div>
+  </div>
+</section>
+
+<!-- CLOSING / START -->
+<section class="closing" id="start">
+  <div class="bg"><img loading="lazy" decoding="async" data-asset="bahria-street.webp" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'%3E%3C/svg%3E" alt=""></div>
+  <div class="shade"></div>
+  <div class="closing-inner">
+    <div class="rv">
+      <p class="eyebrow light">Book a meeting · Lahore</p>
+      <h2>Bring the land.<br>We&rsquo;ll bring<br>the <span class="script">rest.</span></h2>
+      <p class="lede">Book a meeting or a consultation and tell us about the plot — DHA, Bahria Town or anywhere in Lahore — and the home you imagine. You receive a considered proposal: scope, drawings programme, timeline and a fixed route to keys.</p>
+      <div class="closing-points">
+        <div><b>01</b><span>Site study &amp; feasibility, before any commitment</span></div>
+        <div><b>02</b><span>2D maps and 3D elevations you approve first</span></div>
+        <div><b>03</b><span>One contract from design through handover</span></div>
+      </div>
+    </div>
+
+    <div class="form-card">
+      <form id="proposalForm" novalidate>
+        <svg class="form-mark" aria-hidden="true"><use href="#ad-mark"/></svg>
+        <h3>Book a consultation</h3>
+        <p>Share the essentials and your preferred meeting. Your meeting brief is prepared instantly as a downloadable document.</p>
+        <div class="form-grid">
+          <div><label class="fl" for="fName">Your name</label><input id="fName" required autocomplete="name" placeholder="Full name"></div>
+          <div><label class="fl" for="fCity">Project area</label><input id="fCity" required placeholder="DHA / Bahria Town / Johar Town, Lahore"></div>
+          <div>
+            <label class="fl" for="fService">Service needed</label>
+            <select id="fService">
+              <option>Turnkey Solutions</option><option>Architectural Design</option>
+              <option>Structural Design</option><option>Construction Supervision</option>
+              <option>Construction</option><option>Complete design + build</option>
+            </select>
+          </div>
+          <div><label class="fl" for="fSize">Plot / covered area</label><input id="fSize" placeholder="e.g. 1 kanal, 10 marla"></div>
+          <div>
+            <label class="fl" for="fMeet">Preferred meeting</label>
+            <select id="fMeet">
+              <option>In-person meeting — Lahore</option><option>Video consultation</option>
+              <option>Site visit at my plot</option>
+            </select>
+          </div>
+          <div><label class="fl" for="fWhen">Preferred day / time</label><input id="fWhen" placeholder="e.g. Saturday afternoon"></div>
+          <div class="full"><label class="fl" for="fMsg">About your project</label>
+            <textarea id="fMsg" placeholder="Floors, rooms, style, timeline — anything that helps us propose well."></textarea></div>
+        </div>
+        <p id="formError" style="color:#a33;font-size:.88rem;margin-top:12px;display:none">Please add your name and the project area so the brief is complete.</p>
+        <button class="cta dark submit" type="submit">Book my meeting →</button>
+      </form>
+      <div class="form-success" id="formSuccess">
+        <div class="tick">✓</div>
+        <h4>Your brief is ready.</h4>
+        <p id="successText">Thank you. Your meeting brief has been prepared and downloaded — keep it with your plot documents for your meeting with our Lahore studio.</p>
+        <button class="cta dark" id="downloadAgain" type="button">Download brief again</button>
+        <div style="margin-top:12px"><button class="pill" id="sendAnother" type="button">Prepare another brief</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="logo" href="#top">
+          <svg class="logo-mark" aria-hidden="true"><use href="#ad-mark"/></svg>
+    <span class="wordmark"><span class="wm-name">Azad</span><span class="wm-sub">Developer</span></span>
+        </a>
+        <p style="margin-top:18px;max-width:320px;color:rgba(233,226,208,.7);font-size:.92rem">Architectural design, structural engineering, construction supervision, construction and turnkey delivery — one Lahore studio, one standard, serving DHA, Bahria Town and LDA-approved plots.</p>
+      </div>
+      <div class="foot-links">
+        <div><b>Services</b>
+          <a href="#services">Architectural Design</a><a href="#services">Structural Design</a>
+          <a href="#services">Construction Supervision</a><a href="#services">Construction</a>
+          <a href="#services">Turnkey Solutions</a>
+        </div>
+        <div><b>Explore</b>
+          <a href="#top">The Build</a><a href="#projects">Projects</a><a href="#clients">Clients</a>
+          <a href="#reviews">Reviews</a><a href="#studio">Exterior Studio</a><a href="#estimate">Estimate</a>
+        </div>
+        <div><b>Begin</b>
+          <a href="#start">Book a Meeting</a><a href="#start">Book a Consultation</a>
+          <a href="#profile" id="openFlipbookFoot">Company Profile — flipbook</a>
+          <a href="#" data-pdf download="Azad-Developer-Company-Profile.pdf">Download company profile (PDF)</a>
+          <a href="https://wa.me/923194972752?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20discuss%20my%20project%20with%20Azad%20Developer." target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a href="#estimate">Plan your build</a><a href="#top">Back to top</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-giant" aria-hidden="true">Azad Developer</div>
+    <p class="foot-tag">from the first line to the last light switch</p>
+    <div class="foot-base">
+      <span>© 2026 Azad Developer. All rights reserved.</span>
+      <span>Lahore, Pakistan · Architecture · Structure · Construction · Turnkey</span>
+    </div>
+  </div>
+</footer>
+<a class="float-cta" id="floatCta" href="#start">Book a Meeting →</a>
+<a class="wa-float" id="waFloat" href="https://wa.me/923194972752?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20discuss%20my%20project%20with%20Azad%20Developer." target="_blank" rel="noopener" aria-label="Chat with Azad Developer on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.94 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 4.54 0 8.23 3.7 8.23 8.24 0 4.53-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
+
+<div class="flipbook" id="flipbook" role="dialog" aria-modal="true" aria-label="Azad Developer company profile flipbook">
+  <div class="fb-bar">
+    <div class="fb-title"><small>Azad Developer · Lahore</small>Company Profile</div>
+    <a class="fb-btn" href="#" data-pdf download="Azad-Developer-Company-Profile.pdf">Download PDF ↓</a>
+    <a class="fb-btn" href="#" data-pdf target="_blank" rel="noopener">Open PDF ↗</a>
+    <a class="fb-btn" href="https://wa.me/923194972752?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20discuss%20my%20project%20with%20Azad%20Developer." target="_blank" rel="noopener">WhatsApp</a>
+    <button class="fb-btn" type="button" id="fbClose">Close ✕</button>
+  </div>
+  <div class="fb-progress" aria-hidden="true"><i id="fbBar"></i></div>
+  <div class="fb-stage" id="fbStage">
+    <button class="fb-nav" type="button" id="fbPrev" aria-label="Previous page">‹</button>
+    <div class="fb-pages" id="fbPages"></div>
+    <button class="fb-nav" type="button" id="fbNext" aria-label="Next page">›</button>
+  </div>
+  <div class="fb-foot">
+    <span id="fbCount">Page 1 of 20</span>
+    <span class="fb-hint">Swipe, tap the arrows, or use ← → keys</span>
+  </div>
+</div>
+<script>
+/* COMPANY PROFILE FLIPBOOK — standalone on purpose: it must keep working
+   even if the 3D film / main page script hits a device-specific error. */
+(function(){
+"use strict";
+function $(q){return document.querySelector(q)}
+var fb=$("#flipbook"),fbPages=$("#fbPages"),fbCount=$("#fbCount"),fbBar=$("#fbBar"),
+    fbPrev=$("#fbPrev"),fbNext=$("#fbNext"),FB_TOTAL=20,fbPage=1,fbLastFocus=null,fbOpenedAt=0;
+if(!fb||!fbPages)return;
+function fbPageKey(n){return "page-"+(n<10?"0":"")+n+".webp"}
+function fbSrc(n){return window.AzadAssets?window.AzadAssets.url(fbPageKey(n)):""}
+function fbStep(){return window.innerWidth>920?2:1}
+function fbPreload(n){
+  if(n<1||n>FB_TOTAL||!window.AzadAssets)return;
+  window.AzadAssets.load(fbPageKey(n)).then(function(u){var i=new Image();i.src=u}).catch(function(){});
+}
+function fbRender(dir){
+  var step=fbStep();
+  if(step===2&&fbPage>1&&fbPage%2===1)fbPage-=1;
+  fbPage=Math.max(1,Math.min(fbPage,FB_TOTAL));
+  var nums=[],i;for(i=0;i<step&&fbPage+i<=FB_TOTAL;i++)nums.push(fbPage+i);
+  fbPages.innerHTML="";
+  nums.forEach(function(n){
+    var im=document.createElement("img");
+    im.alt="Azad Developer company profile \u2014 page "+n+" of "+FB_TOTAL;
+    im.decoding="async";
+    im.onload=function(){im.classList.add("ready")};
+    im.onerror=function(){im.classList.add("err");im.alt="Page "+n+" could not load here \u2014 use Open PDF above to read the profile."};
+    var u=fbSrc(n);
+    if(u){im.src=u;if(im.complete&&im.naturalWidth)im.classList.add("ready")}
+    else if(window.AzadAssets){
+      window.AzadAssets.load(fbPageKey(n)).then(function(u2){
+        if(im.parentNode===fbPages)im.src=u2;
+      }).catch(function(){im.classList.add("err")});
+    }
+    fbPages.appendChild(im);
+  });
+  fbCount.textContent=nums.length>1?("Pages "+nums[0]+"\u2013"+nums[nums.length-1]+" of "+FB_TOTAL):("Page "+nums[0]+" of "+FB_TOTAL);
+  if(fbBar)fbBar.style.width=(nums[nums.length-1]/FB_TOTAL*100)+"%";
+  fbPrev.disabled=fbPage<=1;fbNext.disabled=fbPage+step>FB_TOTAL;
+  fbPreload(fbPage+step);fbPreload(fbPage+step+1);fbPreload(fbPage-1);
+  if(dir){fbPages.classList.remove("turn-next","turn-prev");void fbPages.offsetWidth;
+    fbPages.classList.add(dir>0?"turn-next":"turn-prev");}
+}
+function fbOpen(e){
+  if(e&&e.preventDefault)e.preventDefault();
+  var now=Date.now();if(now-fbOpenedAt<400)return;fbOpenedAt=now;
+  fbLastFocus=document.activeElement;
+  fb.classList.add("open");
+  document.documentElement.style.overflow="hidden";
+  document.body.style.overflow="hidden";
+  fbRender(0);
+  /* If the host frame sizes fixed elements to the document instead of the
+     viewport, the overlay can sit off-screen: bring it into view. */
+  var r=fb.getBoundingClientRect();
+  if(r.top>4||r.bottom<window.innerHeight-4){
+    try{fb.scrollIntoView({block:"start"})}catch(err){fb.scrollIntoView()}
+  }
+}
+function fbClose(){
+  fb.classList.remove("open");
+  document.documentElement.style.overflow="";
+  document.body.style.overflow="";
+  if(fbLastFocus&&fbLastFocus.focus){try{fbLastFocus.focus({preventScroll:true})}catch(err){}}
+}
+function fbTurn(dir){
+  var step=fbStep(),next=fbPage+dir*step;
+  if(next<1||next>FB_TOTAL)return;
+  fbPage=next;fbRender(dir);
+}
+function openerOf(t){
+  while(t&&t!==document){
+    if(t.id==="openFlipbook"||t.id==="openFlipbookCover"||t.id==="openFlipbookFoot")return t;
+    t=t.parentNode;
+  }
+  return null;
+}
+/* Delegated binding: works no matter when/if the main script runs. */
+document.addEventListener("click",function(e){if(openerOf(e.target))fbOpen(e)});
+/* Touch fallback: some mobile webviews swallow the synthetic click on a
+   button full of child elements. A still tap (not a scroll) opens it. */
+var tapX=null,tapY=null;
+document.addEventListener("touchstart",function(e){
+  if(openerOf(e.target)&&e.touches.length===1){tapX=e.touches[0].clientX;tapY=e.touches[0].clientY}
+  else{tapX=tapY=null}
+},{passive:true});
+document.addEventListener("touchend",function(e){
+  if(tapX===null)return;
+  var t=e.changedTouches[0],dx=t.clientX-tapX,dy=t.clientY-tapY;tapX=tapY=null;
+  if(Math.abs(dx)<12&&Math.abs(dy)<12&&openerOf(e.target)){e.preventDefault();fbOpen(e)}
+},{passive:false});
+var closeBtn=$("#fbClose");
+if(closeBtn)closeBtn.addEventListener("click",fbClose);
+fbPrev.addEventListener("click",function(){fbTurn(-1)});
+fbNext.addEventListener("click",function(){fbTurn(1)});
+fb.addEventListener("click",function(e){
+  if(e.target===fb||e.target.id==="fbStage"){fbClose();return}
+  /* Tap the page itself: right half turns forward, left half back. */
+  if(e.target&&e.target.tagName==="IMG"&&e.target.parentNode===fbPages){
+    var r=e.target.getBoundingClientRect();
+    fbTurn(e.clientX>r.left+r.width/2?1:-1);
+  }
+});
+document.addEventListener("keydown",function(e){
+  if(!fb.classList.contains("open"))return;
+  if(e.key==="Escape")fbClose();
+  if(e.key==="ArrowRight")fbTurn(1);
+  if(e.key==="ArrowLeft")fbTurn(-1);
+});
+var fbTouchX=null,fbTouchY=null;
+fb.addEventListener("touchstart",function(e){
+  fbTouchX=e.touches[0].clientX;fbTouchY=e.touches[0].clientY;
+},{passive:true});
+fb.addEventListener("touchend",function(e){
+  if(fbTouchX===null)return;
+  var dx=e.changedTouches[0].clientX-fbTouchX,dy=e.changedTouches[0].clientY-fbTouchY;
+  fbTouchX=fbTouchY=null;
+  if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy))fbTurn(dx<0?1:-1);
+},{passive:true});
+var fbResizeT=null,fbStepWas=fbStep();
+window.addEventListener("resize",function(){
+  if(!fb.classList.contains("open"))return;
+  clearTimeout(fbResizeT);fbResizeT=setTimeout(function(){
+    if(fbStep()!==fbStepWas){fbStepWas=fbStep();fbRender(0)}
+  },220);
+});
+/* Preload all 20 page Blob URLs at boot so opening the flipbook is
+   instant, even on a slow connection. */
+for(var pn=1;pn<=FB_TOTAL;pn++)fbPreload(pn);
+})();
+</script>
+<script>
+(function(){
+"use strict";
+var $=function(s,c){return (c||document).querySelector(s)};
+var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+/* nav */
+var nav=$("#nav");
+function onNav(){var f=document.getElementById("top");var end=f?f.offsetTop+f.offsetHeight-window.innerHeight*.92:window.innerHeight*.72;nav.classList.toggle("solid",window.scrollY>end)}
+window.addEventListener("scroll",onNav,{passive:true});onNav();
+var burger=$("#burger"),menu=$("#mobileMenu");
+burger.addEventListener("click",function(){
+  var open=menu.classList.toggle("open");
+  burger.setAttribute("aria-expanded",open?"true":"false");
+  burger.textContent=open?"✕":"☰";
+});
+$$("a",menu).forEach(function(a){a.addEventListener("click",function(){menu.classList.remove("open");burger.textContent="☰"})});
+
+/* reveal (with fallback so content is never stuck invisible) */
+if("IntersectionObserver" in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+  $$(".rv").forEach(function(el){io.observe(el)});
+  setTimeout(function(){$$(".rv").forEach(function(el){
+    var r=el.getBoundingClientRect();
+    if(r.top<window.innerHeight&&r.bottom>0)el.classList.add("in");
+  })},1600);
+}else{
+  $$(".rv").forEach(function(el){el.classList.add("in")});
+}
+
+/* services */
+var SERVICES=[
+ {t:"Architectural Design",img:"dha-villa.webp",alt:"Modern stone and timber residence in DHA Lahore at dusk",
+  p:"Homes drawn for their exact piece of ground — light, wind, privacy and view studied before a single wall is placed. You approve the house in 3D before it exists in concrete.",
+  chips:["Architectural maps","2D floor plans","3D elevations","DHA / Bahria / LDA approvals","Sections & details"]},
+ {t:"Structural Design",img:"frame.webp",alt:"Concrete structural frame of a house rising at dusk",
+  p:"The skeleton engineered for safety and economy — foundations, columns, beams and slabs calculated, detailed and coordinated with the architecture, never improvised on site.",
+  chips:["Structural maps","Foundation design","RCC detailing","Steel structures","Load calculations"]},
+ {t:"Construction Supervision",img:"site-supervision.webp",alt:"Engineers reviewing blueprints beside a concrete frame on a Lahore building site at sunset",
+  p:"An expert eye on your site at every critical pour and placement — materials checked, drawings enforced, quantities verified, progress reported in plain language.",
+  chips:["Site inspections","Quality control","BOQ verification","Progress reports","Contractor coordination"]},
+ {t:"Construction",img:"frame.webp",alt:"House under construction with concrete frame and scaffolding",
+  p:"Grey structure to final finishes, built by disciplined crews to the approved drawings — clean sites, honest materials and a programme that is actually followed.",
+  chips:["Grey structure","Finishes & fittings","MEP coordination","Landscaping","Handover snagging"]},
+ {t:"Turnkey Solutions",img:"lahore-interior.webp",alt:"Finished double-height living room in a Lahore home, ready to move into",
+  p:"One contract, one responsibility: design, engineering, approvals, construction and interiors — delivered as a finished home with the keys in your hand.",
+  chips:["Design to keys","Fixed proposal","Single contract","Finished interiors","Move-in ready"]}
+];
+var svcImg=$("#svcImg"),svcTitle=$("#svcTitle"),svcText=$("#svcText"),svcChips=$("#svcChips");
+var svcToken=0;
+function setService(i){
+  var s=SERVICES[i];
+  $$(".svc-row").forEach(function(r,j){r.classList.toggle("active",j===i);r.setAttribute("aria-selected",j===i?"true":"false")});
+  svcImg.style.opacity=0;
+  var token=++svcToken;
+  setTimeout(function(){
+    window.AzadAssets.load(s.img).then(function(u){
+      if(token!==svcToken)return;
+      svcImg.src=u;svcImg.alt=s.alt;svcImg.style.opacity=1;
+    }).catch(function(){if(token===svcToken)svcImg.style.opacity=1});
+  },220);
+  svcTitle.textContent=s.t;svcText.textContent=s.p;
+  svcChips.innerHTML=s.chips.map(function(c){return "<span>"+c+"</span>"}).join("");
+}
+$$(".svc-row").forEach(function(r){r.addEventListener("click",function(){setService(+r.dataset.svc)})});
+setService(0);
+
+/* ===== SCROLL FILM: blueprint first -> build -> finished 3D home =====
+   Scroll position is scrubbed frame-by-frame: the first frame is the 2D
+   blueprint map as-is; scrolling DOWN builds foundation, frame, walls,
+   roof and finishes into the finished 3D elevation; scrolling back UP
+   reverses the same frames to the blueprint. Drag to orbit. */
+var filmSec=$("#top"),filmSticky=$("#filmSticky"),filmCopy=$("#filmCopy");
+var PHASES=[
+ {at:0,   label:"Blueprint",  cue:"Scroll to build",
+  k:"Stage 01 — The Blueprint · 2D Map",
+  t:'Every home starts as <span class="script">a line.</span>',
+  p:"This is the 2D blueprint — dimensioned, resolved, ready for DHA, Bahria Town or LDA approval. Scroll down and watch it build into the finished 3D home. Scroll back up and it returns to the drawing."},
+ {at:.18, label:"Foundation", cue:"Keep scrolling",
+  k:"Stage 02 — Foundation",
+  t:'The line takes <span class="script">ground.</span>',
+  p:"Footings and slab rise exactly on the drawn lines — structural maps and architectural maps resolved together before a single pour."},
+ {at:.36, label:"Structure",  cue:"The frame rises",
+  k:"Stage 03 — RCC Frame",
+  t:'Columns. Beams. <span class="script">Certainty.</span>',
+  p:"The engineered skeleton stands up from the plan — supervised at every pour, checked against the drawing, never improvised on site."},
+ {at:.54, label:"Walls",      cue:"Rooms appear",
+  k:"Stage 04 — Walls",
+  t:'The map becomes <span class="script">rooms.</span>',
+  p:"Walls return to their lines and the flat plan gains height — light, privacy and view exactly where the drawing promised them."},
+ {at:.72, label:"Elevation",  cue:"Almost home",
+  k:"Stage 05 — Roof & Elevation",
+  t:'The 3D elevation <span class="script">arrives.</span>',
+  p:"Roof, glass and timber close the front you approved in 3D — the elevation is not a surprise, it is a promise kept."},
+ {at:.88, label:"Handover",   cue:"Scroll on — services",
+  k:"Stage 06 — Handover",
+  t:'It stands <span class="script">up.</span>',
+  p:"Lights on, keys in your hand. One Lahore studio, one contract — from the first line to the last light switch. Scroll back up any time to see the blueprint again, or book a consultation to begin yours."}
+];
+var rail=$("#filmRail"),curPhase=-1,filmTarget=0,filmP=0;
+PHASES.forEach(function(ph,i){
+  var b=document.createElement("button");b.type="button";
+  b.innerHTML="<span>"+ph.label+"</span><i></i>";
+  b.setAttribute("aria-label","Go to stage: "+ph.label);
+  b.addEventListener("click",function(){
+    var span=filmSec.offsetHeight-window.innerHeight;
+    var dest=[.01,.26,.44,.62,.8,.97][i];
+    window.scrollTo({top:filmSec.offsetTop+span*dest,behavior:"smooth"});
+  });
+  rail.appendChild(b);
+});
+function setPhase(i){
+  if(i===curPhase)return;curPhase=i;
+  filmSticky.dataset.phase=i;
+  $$("button",rail).forEach(function(b,j){b.classList.toggle("on",j===i)});
+  $("#filmNow").textContent="0"+(i+1);
+  $("#filmCue").firstChild.textContent=PHASES[i].cue+" ";
+  filmCopy.classList.add("fading");
+  setTimeout(function(){
+    $("#filmKicker").textContent=PHASES[i].k;
+    $("#filmTitle").innerHTML=PHASES[i].t;
+    $("#filmText").textContent=PHASES[i].p;
+    filmCopy.classList.remove("fading");
+  },240);
+}
+function readFilm(){
+  var r=filmSec.getBoundingClientRect(),span=filmSec.offsetHeight-window.innerHeight;
+  filmTarget=Math.min(1,Math.max(0,-r.top/span));
+  var i=0;PHASES.forEach(function(ph,j){if(filmTarget>=ph.at)i=j});
+  setPhase(i);
+  $("#filmBar").style.width=(filmTarget*100)+"%";
+  $("#filmPct").textContent=Math.round(filmTarget*100)+"%";
+}
+window.addEventListener("scroll",readFilm,{passive:true});
+window.addEventListener("resize",readFilm);
+
+/* --- 3D scene (procedural house; photo fallback if WebGL/CDN absent) --- */
+var clamp01=function(v){return Math.min(1,Math.max(0,v))};
+var seg=function(p,a,b){var t=clamp01((p-a)/(b-a));return t*t*(3-2*t)};
+var lerp=function(a,b,t){return a+(b-a)*t};
+var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+var orbit={az:0,el:0,dragging:false,lx:0,ly:0};
+var canvas=$("#filmCanvas");
+canvas.addEventListener("pointerdown",function(e){orbit.dragging=true;orbit.lx=e.clientX;orbit.ly=e.clientY;canvas.setPointerCapture(e.pointerId)});
+canvas.addEventListener("pointermove",function(e){
+  if(!orbit.dragging)return;
+  orbit.az+=(e.clientX-orbit.lx)*.005;
+  orbit.el=Math.max(-.35,Math.min(.45,orbit.el+(e.clientY-orbit.ly)*.003));
+  orbit.lx=e.clientX;orbit.ly=e.clientY;
+});
+["pointerup","pointercancel"].forEach(function(ev){canvas.addEventListener(ev,function(){orbit.dragging=false})});
+
+function startFilm(){if(!window.THREE)return;
+ try{
+  var renderer=new THREE.WebGLRenderer({canvas:canvas,antialias:true,alpha:true});
+  renderer.setPixelRatio(Math.min(window.innerWidth<640?1.3:1.6,window.devicePixelRatio||1));
+  renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+  renderer.outputEncoding=THREE.sRGBEncoding;
+  var scene=new THREE.Scene();
+  scene.fog=new THREE.Fog(0x3c4c2e,38,78);
+  var camera=new THREE.PerspectiveCamera(38,1,.1,120);
+  scene.add(new THREE.HemisphereLight(0xfff6e0,0x46573a,1.05));
+  var sun=new THREE.DirectionalLight(0xffe9bd,1.5);
+  sun.position.set(14,18,8);sun.castShadow=true;
+  sun.shadow.mapSize.set(1024,1024);
+  sun.shadow.camera.left=-16;sun.shadow.camera.right=16;
+  sun.shadow.camera.top=16;sun.shadow.camera.bottom=-16;sun.shadow.bias=-.0004;
+  scene.add(sun);
+  var glow=new THREE.PointLight(0xffb45e,0,16);glow.position.set(0,2.2,2.5);scene.add(glow);
+
+  function mat(c,o){var m=new THREE.MeshStandardMaterial({color:c,roughness:.82,metalness:.04,transparent:true});
+    if(o)for(var k in o){if(k==="emissive")m.emissive.setHex(o[k]);else m[k]=o[k]}return m}
+  var M={
+    wall:mat(0xf5ecd7),wall2:mat(0xeadfc6),roof:mat(0x3d5230,{roughness:.6}),
+    charcoal:mat(0x22261f),gold:mat(0xc9a55e,{roughness:.35,metalness:.55}),
+    timber:mat(0x9a6a3f,{roughness:.7}),stone:mat(0x8d867a),
+    glass:mat(0xffc978,{emissive:0xff9d3c,emissiveIntensity:.85,roughness:.2}),
+    glassCool:mat(0x9fc4c2,{emissive:0x2e5a58,emissiveIntensity:.35,roughness:.15}),
+    lawn:mat(0x6b7f4c),lawn2:mat(0x5a6e40),pool:mat(0x2f7d7c,{emissive:0x14504e,emissiveIntensity:.5,roughness:.15}),
+    deck:mat(0xa97c50),trunk:mat(0x5c4630),leaf:mat(0x5d7440),leaf2:mat(0x71894a),leaf3:mat(0x4c6636),
+    column:mat(0xf4efe4),slab:mat(0xb9b0a0)
+  };
+  function box(w,h,d,m,x,y,z,parent){
+    var ms=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);
+    ms.position.set(x,y,z);ms.castShadow=true;ms.receiveShadow=true;
+    (parent||scene).add(ms);return ms;
+  }
+  function edges(mesh,color){
+    var e=new THREE.LineSegments(new THREE.EdgesGeometry(mesh.geometry),
+      new THREE.LineBasicMaterial({color:color||0xe8d9ae,transparent:true,opacity:0}));
+    mesh.add(e);return e;
+  }
+
+  /* ground & plot */
+  var ground=new THREE.Mesh(new THREE.CircleGeometry(30,48),mat(0x4a5c38));
+  ground.rotation.x=-Math.PI/2;ground.position.y=-.32;ground.receiveShadow=true;scene.add(ground);
+  var plot=box(17,.34,12,M.lawn,0,-.17,0);plot.castShadow=false;
+  box(17.3,.14,12.3,M.stone,0,-.36,0).castShadow=false;
+  var pathG=new THREE.Group();scene.add(pathG);
+  for(var pi=0;pi<5;pi++)box(1.5,.07,.85,M.stone,-4.6,.04,2.6+pi*1.05,pathG);
+
+  /* blueprint grid + plan lines */
+  var grid=new THREE.GridHelper(17,34,0x8a6d3b,0x6d7f52);
+  grid.position.y=.05;grid.material.transparent=true;grid.material.opacity=0;scene.add(grid);
+  var planG=new THREE.Group();scene.add(planG);
+  var sheetM=new THREE.MeshStandardMaterial({color:0xf7f1de,roughness:.95,transparent:true,opacity:0});
+  var sheet=new THREE.Mesh(new THREE.PlaneGeometry(13.4,8.2),sheetM);
+  sheet.rotation.x=-Math.PI/2;sheet.position.set(-.3,.045,-.5);sheet.receiveShadow=true;scene.add(sheet);
+  var planMats=[];
+  function planLine(pts,y){
+    var g=new THREE.BufferGeometry().setFromPoints(pts.map(function(q){return new THREE.Vector3(q[0],y||.24,q[1])}));
+    var m=new THREE.LineBasicMaterial({color:0x2f4423,transparent:true,opacity:0});
+    planMats.push(m);var l=new THREE.Line(g,m);planG.add(l);return l;
+  }
+  function planRect(x,z,w,d){planLine([[x-w/2,z-d/2],[x+w/2,z-d/2],[x+w/2,z+d/2],[x-w/2,z+d/2],[x-w/2,z-d/2]])}
+  planRect(-3.2,-.7,5.8,4.8);planRect(2.5,-.9,5,5.2);planRect(-.3,-.8,11.4,5.6);
+  planLine([[-3.2,-3.1],[-3.2,1.7]]);planLine([[-6.1,-.7],[-.3,-.7]]);
+  planLine([[2.5,-3.5],[2.5,1.7]]);planLine([[0,0],[5,0]]);
+  planLine([[-6.1,2.6],[5,2.6]]);planLine([[-6.1,2.35],[-6.1,2.85]]);planLine([[5,2.35],[5,2.85]]);
+  planLine([[6.1,-3.5],[6.1,1.7]]);planLine([[5.85,-3.5],[6.35,-3.5]]);planLine([[5.85,1.7],[6.35,1.7]]);
+  var arcPts=[];for(var ai=0;ai<=20;ai++){var aa=ai/20*Math.PI/2;arcPts.push([-1.6+Math.cos(aa)*1.1,.7+Math.sin(aa)*1.1])}
+  planLine(arcPts);
+  var circPts=[];for(var ci=0;ci<=36;ci++){var ca=ci/36*Math.PI*2;circPts.push([3.9+Math.cos(ca)*.95,-2.2+Math.sin(ca)*.95])}
+  planLine(circPts);
+  /* rooms inside the two wings */
+  planRect(-4.7,-1.9,2.6,2.2);planRect(-1.7,-1.9,2.4,2.2);planRect(-4.7,.9,2.6,1.4);planRect(-1.7,.9,2.4,1.4);
+  planRect(1.4,-2.4,2.4,2);planRect(3.8,-2.4,2.2,2);planRect(1.4,.6,2.4,1.8);planRect(3.9,.7,2,1.6);
+  planRect(-.35,-2.6,1.1,1.5);planRect(-.35,.9,1.1,1.5);
+  /* staircase treads */
+  for(var sti=0;sti<6;sti++)planLine([[1.15+sti*.28,-.55],[1.15+sti*.28,.35]]);
+  planLine([[1.1,-.55],[2.9,-.55]]);planLine([[1.1,.35],[2.9,.35]]);
+  /* door swings */
+  [[-3.4,.2],[.4,-1.4],[2.6,1.55]].forEach(function(q){
+    var dp=[];for(var di2=0;di2<=14;di2++){var da=di2/14*Math.PI/2;dp.push([q[0]+Math.cos(da)*.8,q[1]+Math.sin(da)*.8])}
+    planLine(dp);planLine([[q[0],q[1]],[q[0]+.8,q[1]]]);
+  });
+  /* window marks on the front wall */
+  [[-5.2,-3.4],[-2.6,-.8],[.6,4.4]].forEach(function(q){
+    planLine([[q[0],1.62],[q[1],1.62]]);planLine([[q[0],1.78],[q[1],1.78]]);
+  });
+  /* dimension ticks along the front */
+  for(var dti=0;dti<=8;dti++){var dx=-6.1+dti*1.39;planLine([[dx,2.5],[dx,2.7]])}
+
+  /* foundation */
+  var foundG=new THREE.Group();scene.add(foundG);
+  var foundSlab=box(11.6,.3,5.9,M.slab,-.3,.15,-.8,foundG);
+  var footings=[];
+  [[-5.6,-3.2],[-3.2,-3.2],[-.6,-3.2],[2.4,-3.4],[4.8,-3.4],[-5.6,1.6],[-.6,1.6],[4.8,1.6]].forEach(function(q){
+    footings.push(box(.85,.5,.85,M.stone,q[0],.25,q[1],foundG));
+  });
+
+  /* structural columns + beams */
+  var frameG=new THREE.Group();scene.add(frameG);
+  var columns=[];
+  [[-5.9,-3],[ -3.2,-3],[-.5,-3],[2.3,-3.3],[4.7,-3.3],[-5.9,1.5],[-.5,1.5],[4.7,1.5]].forEach(function(q,i){
+    var c=new THREE.Mesh(new THREE.CylinderGeometry(.17,.17,3.5,12),M.column);
+    c.position.set(q[0],1.75,q[1]);c.castShadow=true;frameG.add(c);columns.push(c);
+  });
+  var beams=[];
+  beams.push(box(11.2,.34,.34,M.column,-.6,3.55,-3,frameG));
+  beams.push(box(11.2,.34,.34,M.column,-.6,3.55,1.5,frameG));
+  beams.push(box(.34,.34,4.8,M.column,-5.9,3.55,-.75,frameG));
+  beams.push(box(.34,.34,5.1,M.column,4.7,3.55,-.9,frameG));
+
+  /* walls (two volumes) with window glass as children */
+  var walls=[];
+  function wallVolume(w,h,d,m,x,z,ex,ez){
+    var g=new THREE.Group();g.position.set(x,0,z);scene.add(g);
+    var body=box(w,h,d,m,0,h/2,0,g);var ed=edges(body,0x8a6d3b);
+    var rec={g:g,body:body,edge:ed,h:h,x:x,z:z,ex:ex,ez:ez};
+    walls.push(rec);return rec;
+  }
+  var wingL=wallVolume(5.8,2.7,4.8,M.wall,-3.2,-.7,-1.7,.9);
+  var wingR=wallVolume(5,3.7,5.2,M.wall2,2.5,-.9,1.8,-.7);
+  var glassMeshes=[];
+  function windowPane(parent,w,h,x,y,z,ry,cool){
+    var p=new THREE.Mesh(new THREE.PlaneGeometry(w,h),cool?M.glassCool:M.glass);
+    p.position.set(x,y,z);if(ry)p.rotation.y=ry;parent.add(p);glassMeshes.push(p);
+    var fr=box(w+.1,.09,.06,M.charcoal,x,y+h/2,z,parent);if(ry)fr.rotation.y=ry;
+    var fr2=box(w+.1,.09,.06,M.charcoal,x,y-h/2,z,parent);if(ry)fr2.rotation.y=ry;
+    return p;
+  }
+  /* front glass (z+) */
+  windowPane(wingL.g,2.2,1.7,-1.3,1.45,2.42);windowPane(wingL.g,1.5,1.7,1.5,1.45,2.42);
+  windowPane(wingR.g,3.4,2.5,0,1.85,2.62);
+  windowPane(wingR.g,1.3,1.5,2.52,2.1,0,Math.PI/2,true);
+  windowPane(wingL.g,1.6,1.4,-2.92,1.5,0,-Math.PI/2,true);
+  /* mullions */
+  [-1.1,0,1.1].forEach(function(mx){box(.07,2.5,.05,M.charcoal,mx,1.85,2.64,wingR.g)});
+  /* door + steps */
+  box(1.05,2.15,.1,M.timber,-.2,1.08,2.43,wingL.g);
+  box(.08,.08,.12,M.gold,.18,1.05,2.5,wingL.g);
+  box(1.7,.16,.8,M.stone,-.2,.08,2.95,wingL.g);
+  /* timber screen slats on right wing front-left */
+  for(var si=0;si<6;si++)box(.13,3.1,.13,M.timber,-2.35+si*.34,1.65,2.78,wingR.g);
+
+  /* roofs: two shed slabs + gold ridge */
+  var roofG=new THREE.Group();scene.add(roofG);
+  var roofL=box(6.5,.24,5.5,M.roof,-3.2,2.92,-.7,roofG);roofL.rotation.z=.045;edges(roofL,0xcdb07c);
+  var roofR=box(5.7,.26,5.9,M.roof,2.5,3.94,-.9,roofG);roofR.rotation.z=-.04;edges(roofR,0xcdb07c);
+  box(6.5,.09,.12,M.gold,-3.2,3.06,2.02,roofG);
+  box(5.7,.09,.12,M.gold,2.5,4.08,2.02,roofG);
+  box(.55,.65,.55,M.stone,3.9,4.38,-2.2,roofG); /* chimney */
+  /* pergola over deck */
+  var pergG=new THREE.Group();scene.add(pergG);
+  [[5.9,2.2],[5.9,4.6]].forEach(function(q){
+    var post=new THREE.Mesh(new THREE.CylinderGeometry(.11,.11,2.5,10),M.timber);
+    post.position.set(q[0],1.25,q[1]);post.castShadow=true;pergG.add(post);
+  });
+  for(var qi=0;qi<7;qi++)box(2.6,.1,.22,M.timber,4.9,2.56,2.15+qi*.42,pergG);
+
+  /* pool + deck */
+  var poolG=new THREE.Group();scene.add(poolG);
+  box(5.6,.22,2.9,M.deck,3.4,.11,4.05,poolG);
+  var poolWater=box(4.9,.16,2.2,M.pool,3.4,.24,4.05,poolG);
+  box(1.5,.28,.62,M.wall,1.35,.36,4.05,poolG);box(1.5,.28,.62,M.wall,5.45,.36,4.05,poolG);
+  box(.5,.5,.5,M.gold,3.4,.45,5.15,poolG);
+
+  /* trees & shrubs */
+  var trees=[];
+  function tree(x,z,s,m){
+    var g=new THREE.Group();g.position.set(x,0,z);scene.add(g);
+    var tr=new THREE.Mesh(new THREE.CylinderGeometry(.13*s,.18*s,1.5*s,8),M.trunk);
+    tr.position.y=.75*s;tr.castShadow=true;g.add(tr);
+    [[0,2.05,0,1.05],[.62,1.65,.25,.72],[-.58,1.72,-.2,.78]].forEach(function(q){
+      var sp=new THREE.Mesh(new THREE.SphereGeometry(q[3]*s,18,14),m);
+      sp.position.set(q[0]*s,q[1]*s,q[2]*s);sp.castShadow=true;g.add(sp);
+    });
+    g.userData.s=s;trees.push(g);return g;
+  }
+  tree(-7.3,-4.2,1.25,M.leaf);tree(7.4,-4.4,1.1,M.leaf2);tree(-7.5,3.9,.95,M.leaf3);
+  tree(7.6,1.2,.85,M.leaf);tree(-6.4,-1.4,.7,M.leaf2);tree(6.8,5.1,.75,M.leaf3);
+  var shrubs=[];
+  [[-6.2,2.4],[-1.8,2.5],[.9,2.6],[-6.6,-3.6],[6.1,-3.7],[-2.2,5.3]].forEach(function(q,i){
+    var sp=new THREE.Mesh(new THREE.SphereGeometry(.42+(i%3)*.1,14,10),i%2?M.leaf2:M.leaf3);
+    sp.position.set(q[0],.36,q[1]);sp.castShadow=true;scene.add(sp);shrubs.push(sp);
+  });
+  /* hedge back */
+  box(16.4,.85,.6,M.leaf3,0,.42,-5.55);
+
+  /* gold dust particles */
+  var pGeo=new THREE.BufferGeometry(),pCount=260,pPos=new Float32Array(pCount*3);
+  for(var di=0;di<pCount;di++){
+    pPos[di*3]=(Math.random()-.5)*30;pPos[di*3+1]=Math.random()*9+.4;pPos[di*3+2]=(Math.random()-.5)*24;
+  }
+  pGeo.setAttribute("position",new THREE.BufferAttribute(pPos,3));
+  var dust=new THREE.Points(pGeo,new THREE.PointsMaterial({color:0xe8cf96,size:.075,transparent:true,opacity:.65}));
+  scene.add(dust);
+
+  /* camera keyframes: p, azimuth°, elevation°, distance, targetY */
+  var CAM=[[0,4,62,23.5,0],[.18,14,52,21.5,.2],[.36,30,38,19.5,.7],[.54,44,27,18.5,1.2],
+           [.72,18,21,17.5,1.4],[.88,-14,23,18,1.3],[1,-32,26,19,1.2]];
+  function camAt(p){
+    var i=0;while(i<CAM.length-2&&p>CAM[i+1][0])i++;
+    var a=CAM[i],b=CAM[i+1],t=seg(p,a[0],b[0]);
+    return{az:lerp(a[1],b[1],t)*Math.PI/180,el:lerp(a[2],b[2],t)*Math.PI/180,
+           d:lerp(a[3],b[3],t),ty:lerp(a[4],b[4],t)};
+  }
+  /* sky palettes per phase: [sky1, sky2] */
+  var SKY=[[0x6b7d52,0x3c4c2e],[0x63754c,0x36462a],[0x5c6e47,0x314026],[0x667550,0x38482c],
+           [0x707a52,0x3d4a2c],[0x5a6647,0x2f3d26]];
+  function hexCss(n){return "#"+("000000"+n.toString(16)).slice(-6)}
+  function mixHex(a,b,t){
+    var r=Math.round(lerp(a>>16&255,b>>16&255,t)),g=Math.round(lerp(a>>8&255,b>>8&255,t)),
+        bl=Math.round(lerp(a&255,b&255,t));
+    return (r<<16)|(g<<8)|bl;
+  }
+
+  function applyState(p,time){
+    var bp=1-seg(p,.2,.42);                     /* blueprint presence */
+    var wallT=seg(p,.52,.72);
+    walls.forEach(function(w){
+      w.g.position.x=w.x;w.g.position.z=w.z;
+      w.g.scale.y=Math.max(.05,.06+.94*wallT);
+      w.body.castShadow=wallT>.03;w.body.visible=wallT>.005;
+      w.edge.material.opacity=Math.max(bp*.95,seg(p,.52,.66)*(1-seg(p,.8,.92))*.5);
+    });
+    M.wall.opacity=seg(p,.5,.66);M.wall2.opacity=seg(p,.5,.66);
+    /* roof descends onto the walls */
+    var rb=seg(p,.7,.86),roofOp=seg(p,.68,.78);
+    roofG.position.y=(1-rb)*3.4;roofG.rotation.z=0;roofG.rotation.x=0;
+    roofG.visible=roofOp>.01;
+    [M.roof,M.charcoal].forEach(function(m){m.opacity=roofOp});
+    /* glass + glow */
+    var glassOp=seg(p,.76,.9);
+    M.glass.opacity=glassOp;M.glassCool.opacity=glassOp*.95;
+    M.glass.emissiveIntensity=.55+.5*seg(p,.88,1)+Math.sin(time*.002)*.06;
+    glow.intensity=2.2*seg(p,.88,1)*(.92+Math.sin(time*.003)*.08);
+    /* foundation rises off the plan */
+    var fT=seg(p,.08,.24);
+    foundG.scale.set(.72+.28*fT,Math.max(.04,fT),.72+.28*fT);
+    foundG.visible=fT>.01;
+    M.slab.opacity=.35+.65*fT;
+    /* columns + beams */
+    columns.forEach(function(c,i){
+      var t=seg(p,.3+i*.015,.46+i*.015);
+      c.scale.y=Math.max(.001,t);c.position.y=1.75*t;
+      c.visible=t>.01;
+    });
+    var beamT=seg(p,.44,.54);
+    beams.forEach(function(b){b.scale.x=Math.max(.001,beamT);b.visible=beamT>.01});
+    M.column.opacity=seg(p,.28,.36)*(1-seg(p,.68,.82)*.85);
+    frameG.visible=M.column.opacity>.02;
+    /* blueprint lines + grid (full at first frame) */
+    planMats.forEach(function(m){m.opacity=bp*.95});
+    grid.material.opacity=bp*.45;
+    sheetM.opacity=bp*.94;sheet.visible=bp>.01;
+    planG.visible=bp>.01;grid.visible=bp>.01;
+    /* landscape: plan symbols first, full garden at handover */
+    var land=.16+.84*seg(p,.8,.97);
+    trees.forEach(function(t){t.scale.setScalar(Math.max(.08,land))});
+    shrubs.forEach(function(sh){sh.scale.setScalar(Math.max(.1,land))});
+    var poolOp=seg(p,.78,.92);
+    poolG.visible=poolOp>.02;M.pool.opacity=poolOp;M.deck.opacity=poolOp;
+    pergG.visible=poolOp>.02;M.timber.opacity=Math.max(poolOp,glassOp,seg(p,.6,.75));
+    pathG.visible=true;
+    M.lawn.opacity=1-bp*.12;
+    dust.rotation.y=time*.00003;
+    dust.material.opacity=.3+.4*bp+.25*seg(p,.88,1);
+    sun.intensity=lerp(1.3,1.6,seg(p,.7,1));
+    /* sky */
+    var si=0;PHASES.forEach(function(ph,j){if(p>=ph.at)si=j});
+    var sj=Math.min(SKY.length-1,si+1),st=si>=SKY.length-1?0:seg(p,PHASES[si].at,PHASES[sj].at);
+    if(Math.abs(p-(applyState._skyP==null?-1:applyState._skyP))>.004){
+      applyState._skyP=p;
+      filmSticky.style.setProperty("--sky1",hexCss(mixHex(SKY[si][0],SKY[sj][0],st)));
+      filmSticky.style.setProperty("--sky2",hexCss(mixHex(SKY[si][1],SKY[sj][1],st)));
+    }
+    scene.fog.color.setHex(mixHex(SKY[si][1],SKY[sj][1],st));
+  }
+
+  function resize(){
+    var w=filmSticky.clientWidth,h=filmSticky.clientHeight;
+    renderer.setSize(w,h,false);
+    camera.aspect=w/h;
+    camera.fov=w<640?52:38;
+    camera.updateProjectionMatrix();
+  }
+  window.addEventListener("resize",resize);resize();
+  filmSticky.classList.add("webgl-on");
+
+  var filmVisible=true;
+  new IntersectionObserver(function(es){filmVisible=es[0].isIntersecting}).observe(filmSec);
+  function loop(time){
+    requestAnimationFrame(loop);
+    if(!filmVisible)return;
+    filmP+=(filmTarget-filmP)*(reduced?1:.085);
+    if(Math.abs(filmTarget-filmP)<.0004)filmP=filmTarget;
+    applyState(filmP,time||0);
+    var c=camAt(filmP);
+    var sway=reduced||orbit.dragging?0:Math.sin((time||0)*.00022)*.028;
+    var az=c.az+orbit.az+sway,el=Math.max(.08,Math.min(1.35,c.el+orbit.el));
+    var dist=c.d*(camera.aspect<0.8?lerp(1.32,1.9,seg(filmP,.45,1)):camera.aspect<1.2?1.15:1);
+    var tx=camera.aspect>1.2?-1.7:0;
+    camera.position.set(
+      tx+Math.sin(az)*Math.cos(el)*dist,
+      Math.sin(el)*dist+c.ty,
+      Math.cos(az)*Math.cos(el)*dist);
+    camera.lookAt(tx,c.ty,0);
+    renderer.render(scene,camera);
+  }
+  readFilm();filmP=filmTarget;
+  requestAnimationFrame(loop);
+ }catch(err){ /* photo fallback stays */ }
+}
+setTimeout(function(){if(!filmSticky.classList.contains("webgl-on"))filmSticky.classList.add("no-webgl")},2600);
+if(window.THREE){startFilm()}else{
+  var ts=document.createElement("script");ts.async=true;
+  ts.onload=startFilm;
+  window.AzadAssets.load("three.min.js").then(function(u){
+    ts.src=u;document.head.appendChild(ts);
+  }).catch(function(){});
+}
+readFilm();
+
+
+/* before / after */
+var ba=$("#baFrame"),baRange=$("#baRange");
+function setSplit(v){v=Math.min(96,Math.max(4,v));ba.style.setProperty("--split",v+"%");baRange.value=v}
+function baFromEvent(e){
+  var r=ba.getBoundingClientRect();
+  var x=(e.touches?e.touches[0].clientX:e.clientX);
+  setSplit((x-r.left)/r.width*100);
+}
+var baDown=false;
+ba.addEventListener("pointerdown",function(e){baDown=true;ba.setPointerCapture(e.pointerId);baFromEvent(e)});
+ba.addEventListener("pointermove",function(e){if(baDown)baFromEvent(e)});
+ba.addEventListener("pointerup",function(){baDown=false});
+baRange.addEventListener("input",function(){setSplit(+baRange.value)});
+setSplit(50);
+
+/* exterior studio */
+var FINISHES=[
+ {n:"Harbor White",s:"Signature",sw:"#f2eee3",filter:"none",tint:"transparent",op:0,
+  note:"Harbor White — crisp render, timber screens, stone plinth. The signature elevation."},
+ {n:"Black Pine",s:"Bold",sw:"#23281f",filter:"brightness(.62) contrast(1.12) saturate(.72)",tint:"#141a10",op:.42,
+  note:"Black Pine — a dark, monolithic presence softened by warm timber and glass."},
+ {n:"Cedar & Copper",s:"Warm",sw:"#a96f3f",filter:"sepia(.42) saturate(1.25) hue-rotate(-8deg) brightness(.97)",tint:"#7a4a1e",op:.2,
+  note:"Cedar & Copper — warm timber tones that weather gracefully into the landscape."},
+ {n:"Limewashed Stone",s:"Soft",sw:"#d8cbb2",filter:"sepia(.28) brightness(1.06) saturate(.82)",tint:"#c9b48a",op:.22,
+  note:"Limewashed Stone — a soft, mineral finish with the calm of old masonry."},
+ {n:"After Dark",s:"Evening",sw:"#2c3550",filter:"brightness(.55) saturate(.9) hue-rotate(12deg) contrast(1.08)",tint:"#1b2440",op:.38,
+  note:"After Dark — the elevation at dusk, glass glowing, garden lighting taking over."}
+];
+var finishList=$("#finishList"),studioImg=$("#studioImg"),studioTint=$("#studioTint"),finishNote=$("#finishNote");
+FINISHES.forEach(function(f,i){
+  var b=document.createElement("button");b.type="button";b.className="finish"+(i===0?" on":"");
+  b.innerHTML='<span class="sw" style="background:'+f.sw+'"></span><b>'+f.n+'</b><small>'+f.s+'</small>';
+  b.addEventListener("click",function(){
+    $$(".finish",finishList).forEach(function(x,j){x.classList.toggle("on",j===i)});
+    studioImg.style.filter=f.filter;
+    studioTint.style.background=f.tint;studioTint.style.opacity=f.op;
+    finishNote.textContent=f.note;
+  });
+  finishList.appendChild(b);
+});
+finishNote.textContent=FINISHES[0].note;
+
+/* estimate */
+var TIERS={signature:{rate:11500,months:0},estate:{rate:14500,months:3},legacy:{rate:18500,months:6}};
+var LOTS={"DHA Lahore":1,"Bahria Town Lahore":.97,"LDA Lahore":.94};
+var BREAK=[["Design",8],["Permits",4],["Foundation",14],["Structure",28],["Finishes",46]];
+var tier="signature",lot="DHA Lahore";
+var sqftEl=$("#sqft");
+function money(n){
+  if(n>=10000000)return "Rs "+(n/10000000).toFixed(2)+" crore";
+  if(n>=100000)return "Rs "+(n/100000).toFixed(1)+" lakh";
+  return "Rs "+Math.round(n).toLocaleString("en-PK");
+}
+function rateFmt(n){return "Rs "+Math.round(n).toLocaleString("en-PK")}
+function calc(){
+  var sqft=+sqftEl.value;
+  $("#sqftOut").textContent=sqft.toLocaleString("en-US")+" sq ft";
+  var rate=TIERS[tier].rate*LOTS[lot],total=sqft*rate;
+  $("#estTotal").textContent=money(total);
+  $("#estRate").textContent=rateFmt(rate);
+  var months=Math.round(8+sqft/700)+TIERS[tier].months;
+  $("#estTime").textContent=months+" months";
+  $("#estBars").innerHTML=BREAK.map(function(b){
+    return '<div class="bar-row"><span class="bn">'+b[0]+'</span>'+
+      '<span class="bar-track"><i style="width:'+(b[1]/46*100)+'%"></i></span>'+
+      '<span class="bv">'+money(total*b[1]/100)+'</span></div>';
+  }).join("");
+}
+sqftEl.addEventListener("input",calc);
+$$("#tierPills .pill").forEach(function(p){p.addEventListener("click",function(){
+  tier=p.dataset.tier;$$("#tierPills .pill").forEach(function(x){x.classList.toggle("on",x===p)});calc();
+})});
+$$("#lotPills .pill").forEach(function(p){p.addEventListener("click",function(){
+  lot=p.dataset.lot;$$("#lotPills .pill").forEach(function(x){x.classList.toggle("on",x===p)});calc();
+})});
+calc();
+
+/* proposal form — prepares a downloadable brief */
+var lastBrief="";
+function downloadBrief(){
+  if(!lastBrief)return;
+  var blob=new Blob([lastBrief],{type:"text/plain;charset=utf-8"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);a.download="azad-developer-proposal-brief.txt";
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
+}
+$("#proposalForm").addEventListener("submit",function(e){
+  e.preventDefault();
+  var name=$("#fName").value.trim(),city=$("#fCity").value.trim();
+  if(!name||!city){$("#formError").style.display="block";return}
+  $("#formError").style.display="none";
+  var lines=[
+    "AZAD DEVELOPER — PROPOSAL REQUEST BRIEF",
+    "Design · Build · Deliver — Lahore · Architecture · Structure · Construction · Turnkey",
+    "----------------------------------------------",
+    "Name:            "+name,
+    "Project area:    "+city,
+    "Meeting:         "+$("#fMeet").value+($("#fWhen").value.trim()?" — "+$("#fWhen").value.trim():""),
+    "Service needed:  "+$("#fService").value,
+    "Plot / area:     "+($("#fSize").value.trim()||"To be confirmed"),
+    "",
+    "About the project:",
+    $("#fMsg").value.trim()||"—",
+    "",
+    "Planning estimate explored on site: "+$("#estTotal").textContent+
+      " · "+$("#sqftOut").textContent+" · "+tier+" tier · "+lot+" · "+$("#estTime").textContent,
+    "",
+    "Next step: site study and feasibility, then 2D maps and 3D elevations for approval."
+  ];
+  lastBrief=lines.join("\n");
+  downloadBrief();
+  $("#proposalForm").style.display="none";
+  $("#formSuccess").classList.add("show");
+  $("#successText").textContent="Thank you, "+name.split(" ")[0]+". Your meeting brief for "+city+
+    " ("+$("#fMeet").value+") has been prepared and downloaded — keep it with your plot documents for your meeting with our Lahore studio.";
+});
+$("#downloadAgain").addEventListener("click",downloadBrief);
+$("#sendAnother").addEventListener("click",function(){
+  $("#formSuccess").classList.remove("show");
+  $("#proposalForm").style.display="block";
+});
+/* floating CTA hides over the booking section + footer */
+var floatCta=$("#floatCta");
+if(floatCta&&"IntersectionObserver" in window){
+  var hiddenBy={};
+  var hideIo=new IntersectionObserver(function(es){
+    es.forEach(function(e){hiddenBy[e.target.id||"footer"]=e.isIntersecting});
+    floatCta.classList.toggle("hide",!!(hiddenBy.top||hiddenBy.start||hiddenBy.footer));
+    var waF=$("#waFloat");if(waF)waF.classList.toggle("hide",!!(hiddenBy.top||hiddenBy.footer));
+  },{threshold:.12});
+  hideIo.observe($("#top"));hideIo.observe($("#start"));hideIo.observe(document.querySelector("footer"));
+}
+
+})();
+</script>
+</body>
+</html>
